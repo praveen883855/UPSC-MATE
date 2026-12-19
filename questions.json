@@ -1,0 +1,2232 @@
+ [
+  {
+    "subject": "History",
+    "question_en": "Who was the first Governor-General of independent India?",
+    "question_ta": "சுதந்திர இந்தியாவின் முதல் கவர்னர் ஜெனரல் யார்?",
+    "options_en": [
+      "Lord Mountbatten",
+      "C. Rajagopalachari",
+      "Warren Hastings",
+      "Lord Curzon"
+    ],
+    "options_ta": [
+      "லார்டு மவுண்ட்பேட்டன்",
+      "சி. ராஜகோபாலாச்சாரி",
+      "வாரன் ஹேஸ்டிங்ஸ்",
+      "லார்டு கர்சன்"
+    ],
+    "answerIndex": 0,
+    "id": "starter_001",
+    "topic": "General"
+  },
+  {
+    "subject": "Geography",
+    "question_en": "Which is the largest continent?",
+    "question_ta": "உலகின் மிகப்பெரிய கண்டம் எது?",
+    "options_en": [
+      "Asia",
+      "Africa",
+      "Europe",
+      "Australia"
+    ],
+    "options_ta": [
+      "ஆசியா",
+      "ஆப்பிரிக்கா",
+      "ஐரோப்பா",
+      "ஆஸ்திரேலியா"
+    ],
+    "answerIndex": 0,
+    "id": "starter_002",
+    "topic": "General"
+  },
+  {
+    "subject": "Polity",
+    "question_en": "When did the Indian Constitution come into force?",
+    "question_ta": "இந்திய அரசியலமைப்பு எப்போது நடைமுறைக்கு வந்தது?",
+    "options_en": [
+      "1947",
+      "1949",
+      "1950",
+      "1952"
+    ],
+    "options_ta": [
+      "1947",
+      "1949",
+      "1950",
+      "1952"
+    ],
+    "answerIndex": 2,
+    "id": "starter_003",
+    "topic": "General"
+  },
+  {
+    "subject": "Economy",
+    "question_en": "Which institution issues currency notes in India?",
+    "question_ta": "இந்தியாவில் ரூபாய் நோட்டுகளை வெளியிடும் நிறுவனம் எது?",
+    "options_en": [
+      "SBI",
+      "RBI",
+      "SEBI",
+      "NABARD"
+    ],
+    "options_ta": [
+      "எஸ்பிஐ",
+      "ரிசர்வ் வங்கி",
+      "செபி",
+      "நபார்டு"
+    ],
+    "answerIndex": 1,
+    "id": "starter_004",
+    "topic": "General"
+  },
+  {
+    "id": "econ_001",
+    "sourceYear": null,
+    "subject": "Economy",
+    "topic": "Inflation",
+    "question_en": "Which of the following best describes demand-pull inflation?",
+    "question_ta": "தேவை-உந்துதல் பணவீக்கத்தை (Demand-pull inflation) சிறப்பாக விளக்குவது எது?",
+    "options_en": [
+      "A rise in prices due to an increase in aggregate demand",
+      "A fall in prices due to lower wages",
+      "A rise in production costs alone",
+      "A decrease in the money supply"
+    ],
+    "options_ta": [
+      "மொத்தத் தேவை அதிகரிப்பதால் விலைகள் உயர்வது",
+      "ஊதியம் குறைவதால் விலைகள் குறைவது",
+      "உற்பத்திச் செலவுகள் மட்டும் உயர்வது",
+      "பண அளிப்பு குறைவது"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "Demand-pull inflation occurs when aggregate demand grows faster than the economy's ability to supply goods and services.",
+    "explanation_ta": "பொருட்கள் மற்றும் சேவைகளை வழங்கும் பொருளாதாரத்தின் திறனைவிட மொத்தத் தேவை வேகமாக அதிகரிக்கும்போது தேவை-உந்துதல் பணவீக்கம் ஏற்படுகிறது.",
+    "questionType": "UPSC-syllabus practice",
+    "sourceNote": "Newly written concept practice; not a verbatim or year-attributed PYQ."
+  },
+  {
+    "id": "econ_002",
+    "sourceYear": null,
+    "subject": "Economy",
+    "topic": "Monetary policy",
+    "question_en": "In India, which institution is primarily responsible for formulating monetary policy?",
+    "question_ta": "இந்தியாவில் பணவியல் கொள்கையை உருவாக்குவதற்குப் பிரதான பொறுப்பு வகிக்கும் நிறுவனம் எது?",
+    "options_en": [
+      "NITI Aayog",
+      "Reserve Bank of India",
+      "Finance Commission",
+      "SEBI"
+    ],
+    "options_ta": [
+      "நிதி ஆயோக்",
+      "இந்திய ரிசர்வ் வங்கி",
+      "நிதி ஆணையம்",
+      "செபி"
+    ],
+    "answerIndex": 1,
+    "explanation_en": "The Reserve Bank of India is India's central bank and is responsible for monetary policy, with decisions taken through the Monetary Policy Committee framework.",
+    "explanation_ta": "இந்தியாவின் மத்திய வங்கியான ரிசர்வ் வங்கி பணவியல் கொள்கைக்குப் பொறுப்பாகும். பணவியல் கொள்கைக் குழு அமைப்பின் மூலம் கொள்கை வட்டி முடிவுகள் எடுக்கப்படுகின்றன.",
+    "questionType": "UPSC-syllabus practice",
+    "sourceNote": "Newly written concept practice; not a verbatim or year-attributed PYQ."
+  },
+  {
+    "id": "polity_001",
+    "sourceYear": null,
+    "subject": "Polity",
+    "topic": "Fundamental Rights",
+    "question_en": "Which Part of the Constitution of India contains the Fundamental Rights?",
+    "question_ta": "இந்திய அரசியலமைப்பின் எந்தப் பகுதியில் அடிப்படை உரிமைகள் இடம்பெற்றுள்ளன?",
+    "options_en": [
+      "Part II",
+      "Part III",
+      "Part IV",
+      "Part IVA"
+    ],
+    "options_ta": [
+      "பகுதி II",
+      "பகுதி III",
+      "பகுதி IV",
+      "பகுதி IVA"
+    ],
+    "answerIndex": 1,
+    "explanation_en": "Fundamental Rights are contained in Part III of the Constitution, covering Articles 12 to 35.",
+    "explanation_ta": "அடிப்படை உரிமைகள் அரசியலமைப்பின் பகுதி III-ல், 12 முதல் 35 வரையிலான உறுப்புகளில் இடம்பெற்றுள்ளன.",
+    "questionType": "UPSC-syllabus practice",
+    "sourceNote": "Newly written concept practice; not a verbatim or year-attributed PYQ."
+  },
+  {
+    "id": "polity_002",
+    "sourceYear": null,
+    "subject": "Polity",
+    "topic": "Directive Principles",
+    "question_en": "The Directive Principles of State Policy are:",
+    "question_ta": "அரசின் வழிகாட்டும் நெறிமுறைகள் (Directive Principles of State Policy) எவ்வகையானவை?",
+    "options_en": [
+      "Enforceable by courts in the same way as Fundamental Rights",
+      "Not enforceable by courts, but fundamental in governance",
+      "Applicable only during an Emergency",
+      "A part of the Preamble only"
+    ],
+    "options_ta": [
+      "அடிப்படை உரிமைகளைப் போலவே நீதிமன்றங்களால் அமல்படுத்தக்கூடியவை",
+      "நீதிமன்றங்களால் நேரடியாக அமல்படுத்த முடியாதவை; ஆனால் ஆட்சியில் அடிப்படையானவை",
+      "அவசரநிலையின்போது மட்டும் பொருந்துபவை",
+      "முகவுரையின் ஒரு பகுதி மட்டுமே"
+    ],
+    "answerIndex": 1,
+    "explanation_en": "Article 37 states that the Directive Principles are not enforceable by any court, but are fundamental in the governance of the country.",
+    "explanation_ta": "உறுப்பு 37-ன்படி, வழிகாட்டும் நெறிமுறைகளை எந்த நீதிமன்றத்தாலும் நேரடியாக அமல்படுத்த முடியாது; இருப்பினும் நாட்டின் ஆட்சியில் அவை அடிப்படையானவை.",
+    "questionType": "UPSC-syllabus practice",
+    "sourceNote": "Newly written concept practice; not a verbatim or year-attributed PYQ."
+  },
+  {
+    "id": "history_001",
+    "sourceYear": null,
+    "subject": "History",
+    "topic": "Indian National Movement",
+    "question_en": "The Indian National Congress was founded in which year?",
+    "question_ta": "இந்திய தேசிய காங்கிரஸ் எந்த ஆண்டில் நிறுவப்பட்டது?",
+    "options_en": [
+      "1857",
+      "1885",
+      "1905",
+      "1919"
+    ],
+    "options_ta": [
+      "1857",
+      "1885",
+      "1905",
+      "1919"
+    ],
+    "answerIndex": 1,
+    "explanation_en": "The Indian National Congress was founded in 1885. Its first session was held in Bombay.",
+    "explanation_ta": "இந்திய தேசிய காங்கிரஸ் 1885-ஆம் ஆண்டு நிறுவப்பட்டது. அதன் முதல் மாநாடு பம்பாயில் நடைபெற்றது.",
+    "questionType": "UPSC-syllabus practice",
+    "sourceNote": "Newly written concept practice; not a verbatim or year-attributed PYQ."
+  },
+  {
+    "id": "history_002",
+    "sourceYear": null,
+    "subject": "History",
+    "topic": "Buddhism",
+    "question_en": "The First Buddhist Council is traditionally associated with which ruler?",
+    "question_ta": "முதல் பௌத்த மாநாடு மரபுப்படி எந்த அரசருடன் தொடர்புபடுத்தப்படுகிறது?",
+    "options_en": [
+      "Ashoka",
+      "Ajatashatru",
+      "Kanishka",
+      "Harsha"
+    ],
+    "options_ta": [
+      "அசோகர்",
+      "அஜாதசத்ரு",
+      "கனிஷ்கர்",
+      "ஹர்ஷர்"
+    ],
+    "answerIndex": 1,
+    "explanation_en": "The First Buddhist Council is traditionally said to have been held at Rajagriha under the patronage of Ajatashatru after the Buddha's death.",
+    "explanation_ta": "புத்தரின் மறைவுக்குப் பிறகு, அஜாதசத்ருவின் ஆதரவுடன் ராஜகிருகத்தில் முதல் பௌத்த மாநாடு நடைபெற்றதாக மரபு கூறுகிறது.",
+    "questionType": "UPSC-syllabus practice",
+    "sourceNote": "Newly written concept practice; not a verbatim or year-attributed PYQ."
+  },
+  {
+    "id": "geography_001",
+    "sourceYear": null,
+    "subject": "Geography",
+    "topic": "Indian rivers",
+    "question_en": "Which of the following rivers flows westward and drains into the Arabian Sea?",
+    "question_ta": "கீழ்க்கண்ட நதிகளில் எது மேற்குத் திசையில் பாய்ந்து அரபிக்கடலில் கலக்கிறது?",
+    "options_en": [
+      "Godavari",
+      "Krishna",
+      "Narmada",
+      "Mahanadi"
+    ],
+    "options_ta": [
+      "கோதாவரி",
+      "கிருஷ்ணா",
+      "நர்மதை",
+      "மகாநதி"
+    ],
+    "answerIndex": 2,
+    "explanation_en": "The Narmada flows west through a rift valley and empties into the Arabian Sea. Most major Peninsular rivers flow eastward.",
+    "explanation_ta": "நர்மதை பிளவுப் பள்ளத்தாக்கு வழியாக மேற்கே பாய்ந்து அரபிக்கடலில் கலக்கிறது. தீபகற்பத்தின் பெரும்பாலான முக்கிய நதிகள் கிழக்கே பாய்கின்றன.",
+    "questionType": "UPSC-syllabus practice",
+    "sourceNote": "Newly written concept practice; not a verbatim or year-attributed PYQ."
+  },
+  {
+    "id": "geography_002",
+    "sourceYear": null,
+    "subject": "Geography",
+    "topic": "Monsoon",
+    "question_en": "The southwest monsoon in India is primarily associated with which seasonal period?",
+    "question_ta": "இந்தியாவில் தென்மேற்குப் பருவமழை முக்கியமாக எந்தப் பருவகாலத்துடன் தொடர்புடையது?",
+    "options_en": [
+      "January to March",
+      "June to September",
+      "October to December only",
+      "Throughout the year uniformly"
+    ],
+    "options_ta": [
+      "ஜனவரி முதல் மார்ச் வரை",
+      "ஜூன் முதல் செப்டம்பர் வரை",
+      "அக்டோபர் முதல் டிசம்பர் வரை மட்டும்",
+      "ஆண்டு முழுவதும் ஒரே அளவில்"
+    ],
+    "answerIndex": 1,
+    "explanation_en": "The southwest monsoon provides the major share of India's annual rainfall, mainly during June to September, though regional timing varies.",
+    "explanation_ta": "இந்தியாவின் ஆண்டு மழைப்பொழிவில் பெரும்பகுதியை தென்மேற்குப் பருவமழை வழங்குகிறது. இது பொதுவாக ஜூன் முதல் செப்டம்பர் வரை பெய்யும்; பகுதிகளுக்கு ஏற்ப காலம் மாறலாம்.",
+    "questionType": "UPSC-syllabus practice",
+    "sourceNote": "Newly written concept practice; not a verbatim or year-attributed PYQ."
+  },
+  {
+    "id": "environment_001",
+    "sourceYear": null,
+    "subject": "Environment",
+    "topic": "Biodiversity",
+    "question_en": "A biodiversity hotspot is generally identified using which key criteria?",
+    "question_ta": "உயிர்ப்பன்மைச் சிறப்புப் பகுதி (Biodiversity hotspot) பொதுவாக எந்த முக்கிய அளவுகோல்களின் அடிப்படையில் அடையாளம் காணப்படுகிறது?",
+    "options_en": [
+      "High endemism and severe habitat loss",
+      "High population density alone",
+      "Presence of deserts only",
+      "High annual rainfall alone"
+    ],
+    "options_ta": [
+      "அதிக உள்ளூர் சிற்றினங்கள் மற்றும் கடுமையான வாழிட இழப்பு",
+      "அதிக மக்கள் அடர்த்தி மட்டும்",
+      "பாலைவனங்கள் இருப்பது மட்டும்",
+      "அதிக ஆண்டு மழைப்பொழிவு மட்டும்"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "The widely used criteria include at least 1,500 endemic vascular plant species and loss of at least 70% of the original natural vegetation.",
+    "explanation_ta": "பொதுவாகப் பயன்படுத்தப்படும் அளவுகோல்களில் குறைந்தது 1,500 உள்ளூர் வாஸ்குலார் தாவரச் சிற்றினங்களும், அசல் இயற்கைத் தாவர மூடியின் குறைந்தது 70% இழப்பும் அடங்கும்.",
+    "questionType": "UPSC-syllabus practice",
+    "sourceNote": "Newly written concept practice; not a verbatim or year-attributed PYQ."
+  },
+  {
+    "id": "environment_002",
+    "sourceYear": null,
+    "subject": "Environment",
+    "topic": "Climate change",
+    "question_en": "Which gas is the largest contributor to human-caused radiative forcing among the long-lived greenhouse gases?",
+    "question_ta": "நீண்டகாலம் வளிமண்டலத்தில் நிலைக்கும் பசுமைக்குடில் வாயுக்களில், மனிதச் செயல்களால் ஏற்படும் கதிர்வீச்சுத் தாக்கத்திற்கு மிகப்பெரிய பங்களிப்பை வழங்குவது எது?",
+    "options_en": [
+      "Carbon dioxide",
+      "Neon",
+      "Helium",
+      "Hydrogen"
+    ],
+    "options_ta": [
+      "கார்பன் டைஆக்சைடு",
+      "நியான்",
+      "ஹீலியம்",
+      "ஹைட்ரஜன்"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "Carbon dioxide is the largest contributor to human-caused radiative forcing among long-lived greenhouse gases. Other gases, including methane and nitrous oxide, also contribute significantly.",
+    "explanation_ta": "நீண்டகால பசுமைக்குடில் வாயுக்களில் மனிதச் செயல்களால் ஏற்படும் கதிர்வீச்சுத் தாக்கத்திற்கு கார்பன் டைஆக்சைடு மிகப்பெரிய பங்களிப்பை வழங்குகிறது. மீத்தேன், நைட்ரஸ் ஆக்சைடு போன்றவையும் குறிப்பிடத்தக்க பங்களிப்பை வழங்குகின்றன.",
+    "questionType": "UPSC-syllabus practice",
+    "sourceNote": "Newly written concept practice; not a verbatim or year-attributed PYQ."
+  },
+  {
+    "id": "science_001",
+    "sourceYear": null,
+    "subject": "Science & Technology",
+    "topic": "Vaccines",
+    "question_en": "What is the primary purpose of a vaccine?",
+    "question_ta": "தடுப்பூசியின் முதன்மையான நோக்கம் என்ன?",
+    "options_en": [
+      "To train the immune system to recognise a pathogen or its components",
+      "To kill every microorganism in the body",
+      "To replace all white blood cells",
+      "To provide instant treatment for every infection"
+    ],
+    "options_ta": [
+      "நோய்க்கிருமி அல்லது அதன் கூறுகளை அடையாளம் காண நோய் எதிர்ப்பு அமைப்பைப் பயிற்றுவிப்பது",
+      "உடலில் உள்ள அனைத்து நுண்ணுயிர்களையும் அழிப்பது",
+      "அனைத்து வெள்ளை இரத்த அணுக்களையும் மாற்றுவது",
+      "ஒவ்வொரு தொற்றுக்கும் உடனடி சிகிச்சை அளிப்பது"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "Vaccines safely expose the immune system to an antigen or instructions for making one, helping it develop immune memory and respond more effectively later.",
+    "explanation_ta": "தடுப்பூசிகள் ஆன்டிஜன் அல்லது அதை உருவாக்குவதற்கான வழிமுறையைப் பாதுகாப்பான முறையில் நோய் எதிர்ப்பு அமைப்பிற்கு அறிமுகப்படுத்துகின்றன. இதனால் நோய் எதிர்ப்பு நினைவாற்றல் உருவாகி, பின்னர் சிறப்பாக எதிர்வினையாற்ற உதவுகிறது.",
+    "questionType": "UPSC-syllabus practice",
+    "sourceNote": "Newly written concept practice; not a verbatim or year-attributed PYQ."
+  },
+  {
+    "id": "science_002",
+    "sourceYear": null,
+    "subject": "Science & Technology",
+    "topic": "Space technology",
+    "question_en": "A geostationary satellite appears stationary relative to a point on Earth because it:",
+    "question_ta": "புவிநிலைத்த செயற்கைக்கோள் (Geostationary satellite) பூமியில் உள்ள ஒரு குறிப்பிட்ட இடத்துடன் ஒப்பிடும்போது நிலையாகத் தோன்றுவதற்குக் காரணம் என்ன?",
+    "options_en": [
+      "Orbits above the equator with the same angular speed and direction as Earth's rotation",
+      "Does not move in space",
+      "Orbits over the poles once every 24 hours",
+      "Is located on Earth's surface"
+    ],
+    "options_ta": [
+      "பூமியின் சுழற்சியுடன் ஒரே கோண வேகத்திலும் அதே திசையிலும் பூமத்திய ரேகைக்கு மேலே சுற்றுவது",
+      "விண்வெளியில் நகராமல் இருப்பது",
+      "துருவங்களுக்கு மேலே 24 மணி நேரத்திற்கு ஒருமுறை சுற்றுவது",
+      "பூமியின் மேற்பரப்பில் அமைந்திருப்பது"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "A geostationary satellite has a circular equatorial orbit and an orbital period equal to Earth's rotational period, so it appears fixed over one longitude.",
+    "explanation_ta": "புவிநிலைத்த செயற்கைக்கோள் வட்டமான பூமத்திய ரேகைச் சுற்றுப்பாதையில் பூமியின் சுழற்சிக் காலத்துக்கு இணையான காலத்தில் சுற்றுகிறது. அதனால் ஒரு தீர்க்கரேகைக்கு மேலே நிலையாகத் தோன்றுகிறது.",
+    "questionType": "UPSC-syllabus practice",
+    "sourceNote": "Newly written concept practice; not a verbatim or year-attributed PYQ."
+  },
+  {
+    "id": "artculture_001",
+    "sourceYear": null,
+    "subject": "Art & Culture",
+    "topic": "Buddhist architecture",
+    "question_en": "A stupa in Buddhist architecture is primarily associated with:",
+    "question_ta": "பௌத்தக் கட்டிடக்கலையில் ஸ்தூபம் (Stupa) முதன்மையாக எதனுடன் தொடர்புடையது?",
+    "options_en": [
+      "Relic worship and commemorative practices",
+      "Royal residence",
+      "Ancient market taxation",
+      "Irrigation canals"
+    ],
+    "options_ta": [
+      "புனித நினைவுச்சின்ன வழிபாடு மற்றும் நினைவுகூரும் மரபுகள்",
+      "அரசரின் குடியிருப்பு",
+      "பண்டைய சந்தை வரிவிதிப்பு",
+      "நீர்ப்பாசனக் கால்வாய்கள்"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "Stupas developed as Buddhist commemorative structures, often associated with relics of the Buddha or revered Buddhist figures.",
+    "explanation_ta": "ஸ்தூபங்கள் பௌத்த நினைவுச் சின்னக் கட்டிடங்களாக வளர்ந்தன. அவை புத்தர் அல்லது மதிப்பிற்குரிய பௌத்த ஆளுமைகளின் நினைவுச் சின்னங்களுடன் தொடர்புடையவை.",
+    "questionType": "UPSC-syllabus practice",
+    "sourceNote": "Newly written concept practice; not a verbatim or year-attributed PYQ."
+  },
+  {
+    "id": "artculture_002",
+    "sourceYear": null,
+    "subject": "Art & Culture",
+    "topic": "Classical languages",
+    "question_en": "Which of the following is a classical language of India?",
+    "question_ta": "கீழ்க்கண்டவற்றில் இந்தியாவின் செம்மொழிகளில் ஒன்று எது?",
+    "options_en": [
+      "Tamil",
+      "English",
+      "Portuguese",
+      "Persian"
+    ],
+    "options_ta": [
+      "தமிழ்",
+      "ஆங்கிலம்",
+      "போர்த்துகீசியம்",
+      "பாரசீகம்"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "Tamil is one of India's classical languages and was the first language to receive the classical language designation in 2004.",
+    "explanation_ta": "தமிழ் இந்தியாவின் செம்மொழிகளில் ஒன்றாகும். 2004-ஆம் ஆண்டில் செம்மொழி அந்தஸ்தைப் பெற்ற முதல் மொழி தமிழ்.",
+    "questionType": "UPSC-syllabus practice",
+    "sourceNote": "Newly written concept practice; not a verbatim or year-attributed PYQ."
+  },
+  {
+    "id": "history_003",
+    "sourceYear": null,
+    "subject": "History",
+    "topic": "Mauryan Empire",
+    "question_en": "Which ancient Indian ruler is especially associated with the spread of Dhamma through inscriptions?",
+    "question_ta": "கல்வெட்டுகள் மூலம் தம்மக் கொள்கையைப் பரப்பியதுடன் குறிப்பாகத் தொடர்புடைய பண்டைய இந்திய அரசர் யார்?",
+    "options_en": [
+      "Ashoka",
+      "Chandragupta II",
+      "Pulakeshin II",
+      "Rajaraja Chola I"
+    ],
+    "options_ta": [
+      "அசோகர்",
+      "இரண்டாம் சந்திரகுப்தர்",
+      "இரண்டாம் புலிகேசி",
+      "முதலாம் இராஜராஜ சோழன்"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "Ashoka used rock and pillar edicts to communicate his ideas of Dhamma, ethical conduct and welfare.",
+    "explanation_ta": "அசோகர் தனது தம்மக் கொள்கை, அறநெறி மற்றும் மக்கள் நலக் கருத்துகளைப் பாறைக் கல்வெட்டுகள் மற்றும் தூண் கல்வெட்டுகள் மூலம் அறிவித்தார்.",
+    "questionType": "UPSC-syllabus practice",
+    "sourceNote": "Newly written concept practice; not a verbatim or year-attributed PYQ."
+  },
+  {
+    "id": "polity_003",
+    "sourceYear": null,
+    "subject": "Polity",
+    "topic": "Constitutional bodies",
+    "question_en": "Who appoints the Comptroller and Auditor General of India?",
+    "question_ta": "இந்தியாவின் தலைமை கணக்குத் தணிக்கையாளர் (CAG)-ஐ நியமிப்பவர் யார்?",
+    "options_en": [
+      "The President of India",
+      "The Prime Minister",
+      "The Chief Justice of India",
+      "The Speaker of the Lok Sabha"
+    ],
+    "options_ta": [
+      "இந்தியக் குடியரசுத் தலைவர்",
+      "பிரதமர்",
+      "இந்தியத் தலைமை நீதிபதி",
+      "மக்களவைத் தலைவர்"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "The CAG is appointed by the President of India under Article 148 of the Constitution.",
+    "explanation_ta": "அரசியலமைப்பின் உறுப்பு 148-ன்படி இந்தியக் குடியரசுத் தலைவர் CAG-ஐ நியமிக்கிறார்.",
+    "questionType": "UPSC-syllabus practice",
+    "sourceNote": "Newly written concept practice; not a verbatim or year-attributed PYQ."
+  },
+  {
+    "id": "geography_003",
+    "sourceYear": null,
+    "subject": "Geography",
+    "topic": "Earth's atmosphere",
+    "question_en": "Most weather phenomena such as clouds, rainfall and storms occur in which layer of the atmosphere?",
+    "question_ta": "மேகங்கள், மழைப்பொழிவு, புயல்கள் போன்ற பெரும்பாலான வானிலை நிகழ்வுகள் வளிமண்டலத்தின் எந்த அடுக்கில் நிகழ்கின்றன?",
+    "options_en": [
+      "Troposphere",
+      "Stratosphere",
+      "Mesosphere",
+      "Thermosphere"
+    ],
+    "options_ta": [
+      "அடிவளிமண்டலம்",
+      "அடுக்கு மண்டலம்",
+      "இடை வளிமண்டலம்",
+      "வெப்ப வளிமண்டலம்"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "The troposphere is the lowest atmospheric layer and contains most of the atmosphere's water vapour and weather systems.",
+    "explanation_ta": "அடிவளிமண்டலம் வளிமண்டலத்தின் கீழ் அடுக்காகும். வளிமண்டலத்தின் பெரும்பாலான நீராவியும் வானிலை அமைப்புகளும் இங்கு காணப்படுகின்றன.",
+    "questionType": "UPSC-syllabus practice",
+    "sourceNote": "Newly written concept practice; not a verbatim or year-attributed PYQ."
+  },
+  {
+    "id": "environment_003",
+    "sourceYear": null,
+    "subject": "Environment",
+    "topic": "Protected areas",
+    "question_en": "Which statement best distinguishes a national park from a wildlife sanctuary under India's wildlife protection framework?",
+    "question_ta": "இந்திய வனவிலங்கு பாதுகாப்பு அமைப்பில் தேசியப் பூங்காவையும் வனவிலங்கு சரணாலயத்தையும் வேறுபடுத்தும் சரியான கூற்று எது?",
+    "options_en": [
+      "Human activities and rights are generally more strictly restricted in a national park",
+      "Grazing is always freely allowed in national parks",
+      "A sanctuary can protect only plants, never animals",
+      "There is no legal distinction between them"
+    ],
+    "options_ta": [
+      "தேசியப் பூங்காவில் மனிதச் செயல்பாடுகள் மற்றும் உரிமைகள் பொதுவாகக் கடுமையாகக் கட்டுப்படுத்தப்படுகின்றன",
+      "தேசியப் பூங்காவில் மேய்ச்சல் எப்போதும் தடையின்றி அனுமதிக்கப்படுகிறது",
+      "சரணாலயம் தாவரங்களை மட்டுமே பாதுகாக்கும்; விலங்குகளை அல்ல",
+      "இரண்டிற்கும் சட்டரீதியான வேறுபாடு இல்லை"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "National parks generally have stricter restrictions on activities and rights than wildlife sanctuaries. The exact legal position depends on the Wildlife (Protection) Act and applicable notifications.",
+    "explanation_ta": "வனவிலங்கு சரணாலயங்களை விட தேசியப் பூங்காக்களில் செயல்பாடுகள் மற்றும் உரிமைகள் பொதுவாகக் கடுமையாகக் கட்டுப்படுத்தப்படுகின்றன. துல்லியமான சட்ட நிலை வனவிலங்கு (பாதுகாப்பு) சட்டம் மற்றும் அறிவிப்புகளைப் பொறுத்தது.",
+    "questionType": "UPSC-syllabus practice",
+    "sourceNote": "Newly written concept practice; not a verbatim or year-attributed PYQ."
+  },
+  {
+    "id": "science_003",
+    "sourceYear": null,
+    "subject": "Science & Technology",
+    "topic": "Genetics",
+    "question_en": "In a DNA molecule, adenine pairs with which nitrogenous base?",
+    "question_ta": "DNA மூலக்கூறில் அடினின் (Adenine) எந்த நைட்ரஜன் காரத்துடன் இணைகிறது?",
+    "options_en": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "options_ta": [
+      "தைமின்",
+      "சைட்டோசின்",
+      "குவானின்",
+      "யுராசில்"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "In DNA, adenine pairs with thymine, while cytosine pairs with guanine. In RNA, uracil replaces thymine.",
+    "explanation_ta": "DNA-வில் அடினின் தைமினுடன் இணைகிறது; சைட்டோசின் குவானினுடன் இணைகிறது. RNA-வில் தைமினுக்குப் பதிலாக யுராசில் காணப்படும்.",
+    "questionType": "UPSC-syllabus practice",
+    "sourceNote": "Newly written concept practice; not a verbatim or year-attributed PYQ."
+  },
+  {
+    "id": "economy_003",
+    "sourceYear": null,
+    "subject": "Economy",
+    "topic": "Fiscal policy",
+    "question_en": "Fiscal deficit is broadly defined as:",
+    "question_ta": "நிதிப் பற்றாக்குறை (Fiscal Deficit) என்பது பொதுவாக எவ்வாறு வரையறுக்கப்படுகிறது?",
+    "options_en": [
+      "Total expenditure minus revenue receipts and non-debt capital receipts",
+      "Revenue receipts minus total expenditure",
+      "Exports minus imports",
+      "Tax revenue minus non-tax revenue"
+    ],
+    "options_ta": [
+      "மொத்தச் செலவிலிருந்து வருவாய் வரவுகளையும் கடன் அல்லாத மூலதன வரவுகளையும் கழித்த தொகை",
+      "வருவாய் வரவுகளிலிருந்து மொத்தச் செலவைக் கழித்த தொகை",
+      "ஏற்றுமதியிலிருந்து இறக்குமதியைக் கழித்த தொகை",
+      "வரி வருவாயிலிருந்து வரியல்லா வருவாயைக் கழித்த தொகை"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "Fiscal deficit measures the government's total borrowing requirement: total expenditure minus revenue receipts and non-debt capital receipts.",
+    "explanation_ta": "அரசின் மொத்தக் கடன் தேவையை நிதிப் பற்றாக்குறை காட்டுகிறது: மொத்தச் செலவிலிருந்து வருவாய் வரவுகள் மற்றும் கடன் அல்லாத மூலதன வரவுகளைக் கழித்தால் கிடைக்கும் தொகை.",
+    "questionType": "UPSC-syllabus practice",
+    "sourceNote": "Newly written concept practice; not a verbatim or year-attributed PYQ."
+  },
+  {
+    "id": "polity_004",
+    "sourceYear": null,
+    "subject": "Polity",
+    "topic": "Parliament",
+    "question_en": "A Money Bill can be introduced in which House of the Indian Parliament?",
+    "question_ta": "இந்திய நாடாளுமன்றத்தின் எந்த அவையில் பண மசோதாவை அறிமுகப்படுத்தலாம்?",
+    "options_en": [
+      "Lok Sabha only",
+      "Rajya Sabha only",
+      "Either House",
+      "A joint sitting only"
+    ],
+    "options_ta": [
+      "மக்களவையில் மட்டும்",
+      "மாநிலங்களவையில் மட்டும்",
+      "எந்த அவையிலும்",
+      "கூட்டுக் கூட்டத்தில் மட்டும்"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "A Money Bill can be introduced only in the Lok Sabha, and only on the President's recommendation.",
+    "explanation_ta": "பண மசோதாவை மக்களவையில் மட்டுமே அறிமுகப்படுத்த முடியும்; அதற்குக் குடியரசுத் தலைவரின் பரிந்துரையும் தேவை.",
+    "questionType": "UPSC-syllabus practice",
+    "sourceNote": "Newly written concept practice; not a verbatim or year-attributed PYQ."
+  },
+  {
+    "id": "practice_001",
+    "sourceYear": null,
+    "subject": "History",
+    "topic": "Ancient India",
+    "question_en": "Which Harappan site is associated with a dockyard?",
+    "question_ta": "கப்பல் துறைமுகத்துடன் தொடர்புடைய ஹரப்பா தளம் எது?",
+    "options_en": [
+      "Lothal",
+      "Kalibangan",
+      "Rakhigarhi",
+      "Banawali"
+    ],
+    "options_ta": [
+      "லோத்தல்",
+      "காளிபங்கன்",
+      "ராகிகரி",
+      "பனாவலி"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "Lothal in Gujarat is associated with a basin interpreted by many scholars as a dockyard.",
+    "explanation_ta": "குஜராத்தில் உள்ள லோத்தலில் கப்பல் துறைமுகமாகக் கருதப்படும் நீர்த்தேக்க அமைப்பு உள்ளது.",
+    "questionType": "practice",
+    "sourceNote": "Original bilingual UPSC-style practice question; not a verbatim official PYQ."
+  },
+  {
+    "id": "practice_002",
+    "sourceYear": null,
+    "subject": "History",
+    "topic": "Ancient India",
+    "question_en": "Who is traditionally associated with the Arthashastra?",
+    "question_ta": "அர்த்தசாஸ்திரத்துடன் பாரம்பரியமாகத் தொடர்புடையவர் யார்?",
+    "options_en": [
+      "Kautilya",
+      "Kalidasa",
+      "Banabhatta",
+      "Panini"
+    ],
+    "options_ta": [
+      "கௌடில்யர்",
+      "காளிதாசர்",
+      "பாணபட்டர்",
+      "பாணினி"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "The Arthashastra is traditionally attributed to Kautilya.",
+    "explanation_ta": "அர்த்தசாஸ்திரம் பாரம்பரியமாக கௌடில்யருக்குச் சொந்தமானதாகக் கருதப்படுகிறது.",
+    "questionType": "practice",
+    "sourceNote": "Original bilingual UPSC-style practice question; not a verbatim official PYQ."
+  },
+  {
+    "id": "practice_003",
+    "sourceYear": null,
+    "subject": "History",
+    "topic": "Ancient India",
+    "question_en": "Mahavira is associated with which religious tradition?",
+    "question_ta": "மகாவீரர் எந்த மத மரபுடன் தொடர்புடையவர்?",
+    "options_en": [
+      "Jainism",
+      "Buddhism",
+      "Ajivika",
+      "Shaivism"
+    ],
+    "options_ta": [
+      "சமணம்",
+      "புத்தம்",
+      "ஆஜீவகம்",
+      "சைவம்"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "Mahavira is regarded as the 24th Tirthankara in Jain tradition.",
+    "explanation_ta": "சமண மரபில் மகாவீரர் 24-ஆவது தீர்த்தங்கரராகக் கருதப்படுகிறார்.",
+    "questionType": "practice",
+    "sourceNote": "Original bilingual UPSC-style practice question; not a verbatim official PYQ."
+  },
+  {
+    "id": "practice_004",
+    "sourceYear": null,
+    "subject": "History",
+    "topic": "Ancient India",
+    "question_en": "Which language was used in many Ashokan inscriptions?",
+    "question_ta": "அசோகரின் பல கல்வெட்டுகளில் பயன்படுத்தப்பட்ட மொழி எது?",
+    "options_en": [
+      "Prakrit",
+      "Persian",
+      "Arabic",
+      "French"
+    ],
+    "options_ta": [
+      "பிராகிருதம்",
+      "பாரசீகம்",
+      "அரபு",
+      "பிரெஞ்சு"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "Many Ashokan edicts in the subcontinent were composed in Prakrit.",
+    "explanation_ta": "துணைக்கண்டத்தில் அசோகரின் பல கல்வெட்டுகள் பிராகிருத மொழியில் எழுதப்பட்டன.",
+    "questionType": "practice",
+    "sourceNote": "Original bilingual UPSC-style practice question; not a verbatim official PYQ."
+  },
+  {
+    "id": "practice_005",
+    "sourceYear": null,
+    "subject": "History",
+    "topic": "Ancient India",
+    "question_en": "Nalanda was famous as a centre of what?",
+    "question_ta": "நாளந்தா எதற்கான மையமாகப் புகழ்பெற்றது?",
+    "options_en": [
+      "Higher learning",
+      "Shipbuilding",
+      "Mining",
+      "Textile production"
+    ],
+    "options_ta": [
+      "உயர்கல்வி",
+      "கப்பல் கட்டுதல்",
+      "சுரங்கத் தொழில்",
+      "நெசவு"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "Nalanda was a major centre of Buddhist and other higher learning.",
+    "explanation_ta": "நாளந்தா புத்தமதம் உள்ளிட்ட உயர்கல்விக்கான முக்கிய மையமாக இருந்தது.",
+    "questionType": "practice",
+    "sourceNote": "Original bilingual UPSC-style practice question; not a verbatim official PYQ."
+  },
+  {
+    "id": "practice_006",
+    "sourceYear": null,
+    "subject": "History",
+    "topic": "Medieval India",
+    "question_en": "Who founded Mughal rule in India?",
+    "question_ta": "இந்தியாவில் முகலாய ஆட்சியை நிறுவியவர் யார்?",
+    "options_en": [
+      "Babur",
+      "Akbar",
+      "Humayun",
+      "Shah Jahan"
+    ],
+    "options_ta": [
+      "பாபர்",
+      "அக்பர்",
+      "ஹுமாயூன்",
+      "ஷாஜகான்"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "Babur established Mughal rule after the First Battle of Panipat in 1526.",
+    "explanation_ta": "1526-ஆம் ஆண்டு முதல் பானிபட் போருக்குப் பிறகு பாபர் முகலாய ஆட்சியை நிறுவினார்.",
+    "questionType": "practice",
+    "sourceNote": "Original bilingual UPSC-style practice question; not a verbatim official PYQ."
+  },
+  {
+    "id": "practice_007",
+    "sourceYear": null,
+    "subject": "History",
+    "topic": "Medieval India",
+    "question_en": "The Bhakti poet Kabir is known for stressing what?",
+    "question_ta": "பக்திக் கவிஞர் கபீர் எதனை வலியுறுத்தினார்?",
+    "options_en": [
+      "Devotion beyond rigid rituals",
+      "Only royal rituals",
+      "Military conquest",
+      "Sea trade"
+    ],
+    "options_ta": [
+      "கடுமையான சடங்குகளைக் கடந்த பக்தி",
+      "அரச சடங்குகள் மட்டும்",
+      "போர் வெற்றி",
+      "கடல் வாணிபம்"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "Kabir's teachings questioned empty ritual and promoted devotion and social harmony.",
+    "explanation_ta": "கபீரின் போதனைகள் வெற்று சடங்குகளை விமர்சித்து பக்தியையும் சமூக ஒற்றுமையையும் வலியுறுத்தின.",
+    "questionType": "practice",
+    "sourceNote": "Original bilingual UPSC-style practice question; not a verbatim official PYQ."
+  },
+  {
+    "id": "practice_008",
+    "sourceYear": null,
+    "subject": "History",
+    "topic": "Medieval India",
+    "question_en": "Who founded the Vijayanagara kingdom in 1336?",
+    "question_ta": "1336-ஆம் ஆண்டு விஜயநகர அரசை நிறுவியவர்கள் யார்?",
+    "options_en": [
+      "Harihara and Bukka",
+      "Akbar and Birbal",
+      "Rana Sanga and Babur",
+      "Shivaji and Sambhaji"
+    ],
+    "options_ta": [
+      "ஹரிஹரர் மற்றும் புக்கர்",
+      "அக்பர் மற்றும் பீர்பால்",
+      "ராணா சங்கா மற்றும் பாபர்",
+      "சிவாஜி மற்றும் சம்பாஜி"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "Harihara and Bukka are credited with founding Vijayanagara.",
+    "explanation_ta": "விஜயநகர அரசை நிறுவியவர்களாக ஹரிஹரரும் புக்கரும் கருதப்படுகின்றனர்.",
+    "questionType": "practice",
+    "sourceNote": "Original bilingual UPSC-style practice question; not a verbatim official PYQ."
+  },
+  {
+    "id": "practice_009",
+    "sourceYear": null,
+    "subject": "History",
+    "topic": "Modern India",
+    "question_en": "In which year was the Indian National Congress founded?",
+    "question_ta": "இந்திய தேசிய காங்கிரஸ் எந்த ஆண்டு தொடங்கப்பட்டது?",
+    "options_en": [
+      "1885",
+      "1905",
+      "1919",
+      "1942"
+    ],
+    "options_ta": [
+      "1885",
+      "1905",
+      "1919",
+      "1942"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "The Indian National Congress was founded in 1885.",
+    "explanation_ta": "இந்திய தேசிய காங்கிரஸ் 1885-ஆம் ஆண்டு தொடங்கப்பட்டது.",
+    "questionType": "practice",
+    "sourceNote": "Original bilingual UPSC-style practice question; not a verbatim official PYQ."
+  },
+  {
+    "id": "practice_010",
+    "sourceYear": null,
+    "subject": "History",
+    "topic": "Modern India",
+    "question_en": "The Swadeshi Movement was closely linked to which event?",
+    "question_ta": "சுதேசி இயக்கம் எந்த நிகழ்வுடன் நெருங்கிய தொடர்புடையது?",
+    "options_en": [
+      "Partition of Bengal in 1905",
+      "Quit India Movement",
+      "Simon Commission",
+      "Dandi March"
+    ],
+    "options_ta": [
+      "1905 வங்காளப் பிரிவு",
+      "வெள்ளையனே வெளியேறு இயக்கம்",
+      "சைமன் கமிஷன்",
+      "தண்டி யாத்திரை"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "The 1905 partition of Bengal triggered the Swadeshi and boycott movements.",
+    "explanation_ta": "1905-ஆம் ஆண்டு வங்காளப் பிரிவு சுதேசி மற்றும் புறக்கணிப்பு இயக்கங்களைத் தூண்டியது.",
+    "questionType": "practice",
+    "sourceNote": "Original bilingual UPSC-style practice question; not a verbatim official PYQ."
+  },
+  {
+    "id": "practice_011",
+    "sourceYear": null,
+    "subject": "History",
+    "topic": "Modern India",
+    "question_en": "Who led the Dandi March in 1930?",
+    "question_ta": "1930-ஆம் ஆண்டு தண்டி யாத்திரையை வழிநடத்தியவர் யார்?",
+    "options_en": [
+      "Mahatma Gandhi",
+      "Subhas Chandra Bose",
+      "Sardar Patel",
+      "Jawaharlal Nehru"
+    ],
+    "options_ta": [
+      "மகாத்மா காந்தி",
+      "சுபாஷ் சந்திர போஸ்",
+      "சர்தார் படேல்",
+      "ஜவஹர்லால் நேரு"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "Gandhi led the Salt March to challenge the colonial salt laws.",
+    "explanation_ta": "காலனித்துவ உப்புச் சட்டத்தை எதிர்த்து காந்தி உப்பு சத்தியாகிரகப் பயணத்தை நடத்தினார்.",
+    "questionType": "practice",
+    "sourceNote": "Original bilingual UPSC-style practice question; not a verbatim official PYQ."
+  },
+  {
+    "id": "practice_012",
+    "sourceYear": null,
+    "subject": "History",
+    "topic": "Modern India",
+    "question_en": "The Quit India Movement was launched in which year?",
+    "question_ta": "வெள்ளையனே வெளியேறு இயக்கம் எந்த ஆண்டு தொடங்கப்பட்டது?",
+    "options_en": [
+      "1942",
+      "1930",
+      "1919",
+      "1946"
+    ],
+    "options_ta": [
+      "1942",
+      "1930",
+      "1919",
+      "1946"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "The Quit India resolution was adopted in August 1942.",
+    "explanation_ta": "வெள்ளையனே வெளியேறு தீர்மானம் 1942 ஆகஸ்டில் ஏற்கப்பட்டது.",
+    "questionType": "practice",
+    "sourceNote": "Original bilingual UPSC-style practice question; not a verbatim official PYQ."
+  },
+  {
+    "id": "practice_013",
+    "sourceYear": null,
+    "subject": "Geography",
+    "topic": "Physical Geography",
+    "question_en": "Which is the largest continent by area?",
+    "question_ta": "பரப்பளவில் மிகப்பெரிய கண்டம் எது?",
+    "options_en": [
+      "Asia",
+      "Africa",
+      "Europe",
+      "Australia"
+    ],
+    "options_ta": [
+      "ஆசியா",
+      "ஆப்பிரிக்கா",
+      "ஐரோப்பா",
+      "ஆஸ்திரேலியா"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "Asia is the world's largest continent by area.",
+    "explanation_ta": "ஆசியா பரப்பளவில் உலகின் மிகப்பெரிய கண்டமாகும்.",
+    "questionType": "practice",
+    "sourceNote": "Original bilingual UPSC-style practice question; not a verbatim official PYQ."
+  },
+  {
+    "id": "practice_014",
+    "sourceYear": null,
+    "subject": "Geography",
+    "topic": "Physical Geography",
+    "question_en": "At which latitude is the Equator located?",
+    "question_ta": "நிலநடுக்கோடு எந்த அட்சரேகையில் உள்ளது?",
+    "options_en": [
+      "0°",
+      "23.5° N",
+      "23.5° S",
+      "66.5° N"
+    ],
+    "options_ta": [
+      "0°",
+      "23.5° வடக்கு",
+      "23.5° தெற்கு",
+      "66.5° வடக்கு"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "The Equator is the zero-degree latitude line.",
+    "explanation_ta": "நிலநடுக்கோடு 0° அட்சரேகையாகும்.",
+    "questionType": "practice",
+    "sourceNote": "Original bilingual UPSC-style practice question; not a verbatim official PYQ."
+  },
+  {
+    "id": "practice_015",
+    "sourceYear": null,
+    "subject": "Geography",
+    "topic": "Physical Geography",
+    "question_en": "Most weather phenomena occur in which atmospheric layer?",
+    "question_ta": "பெரும்பாலான வானிலை நிகழ்வுகள் வளிமண்டலத்தின் எந்த அடுக்கில் நடைபெறுகின்றன?",
+    "options_en": [
+      "Troposphere",
+      "Stratosphere",
+      "Mesosphere",
+      "Thermosphere"
+    ],
+    "options_ta": [
+      "அடிவளிமண்டலம்",
+      "அடுக்கு மண்டலம்",
+      "இடை மண்டலம்",
+      "வெப்ப மண்டலம்"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "Clouds and rainfall mainly occur in the troposphere.",
+    "explanation_ta": "மேகங்கள் மற்றும் மழை பெரும்பாலும் அடிவளிமண்டலத்தில் நிகழ்கின்றன.",
+    "questionType": "practice",
+    "sourceNote": "Original bilingual UPSC-style practice question; not a verbatim official PYQ."
+  },
+  {
+    "id": "practice_016",
+    "sourceYear": null,
+    "subject": "Geography",
+    "topic": "Indian Geography",
+    "question_en": "Which river is often called the Dakshin Ganga?",
+    "question_ta": "தட்சிண கங்கை என்று அழைக்கப்படும் ஆறு எது?",
+    "options_en": [
+      "Godavari",
+      "Krishna",
+      "Kaveri",
+      "Narmada"
+    ],
+    "options_ta": [
+      "கோதாவரி",
+      "கிருஷ்ணா",
+      "காவிரி",
+      "நர்மதை"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "The Godavari is popularly known as the Dakshin Ganga.",
+    "explanation_ta": "கோதாவரி ஆறு தட்சிண கங்கை என்று அழைக்கப்படுகிறது.",
+    "questionType": "practice",
+    "sourceNote": "Original bilingual UPSC-style practice question; not a verbatim official PYQ."
+  },
+  {
+    "id": "practice_017",
+    "sourceYear": null,
+    "subject": "Geography",
+    "topic": "Indian Geography",
+    "question_en": "Black soil is especially suitable for which crop?",
+    "question_ta": "கரிசல் மண் எந்தப் பயிருக்கு மிகவும் ஏற்றது?",
+    "options_en": [
+      "Cotton",
+      "Tea",
+      "Jute",
+      "Coffee"
+    ],
+    "options_ta": [
+      "பருத்தி",
+      "தேயிலை",
+      "சணல்",
+      "காபி"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "Black soil retains moisture and supports cotton cultivation.",
+    "explanation_ta": "கரிசல் மண் ஈரப்பதத்தைத் தக்கவைத்து பருத்தி சாகுபடிக்கு உதவுகிறது.",
+    "questionType": "practice",
+    "sourceNote": "Original bilingual UPSC-style practice question; not a verbatim official PYQ."
+  },
+  {
+    "id": "practice_018",
+    "sourceYear": null,
+    "subject": "Geography",
+    "topic": "Indian Geography",
+    "question_en": "Which Indian state has the longest coastline among states?",
+    "question_ta": "இந்திய மாநிலங்களில் மிக நீளமான கடற்கரையைக் கொண்டது எது?",
+    "options_en": [
+      "Gujarat",
+      "Tamil Nadu",
+      "Odisha",
+      "Kerala"
+    ],
+    "options_ta": [
+      "குஜராத்",
+      "தமிழ்நாடு",
+      "ஒடிசா",
+      "கேரளா"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "Gujarat has the longest coastline among Indian states.",
+    "explanation_ta": "இந்திய மாநிலங்களில் குஜராத்திற்கே மிக நீளமான கடற்கரை உள்ளது.",
+    "questionType": "practice",
+    "sourceNote": "Original bilingual UPSC-style practice question; not a verbatim official PYQ."
+  },
+  {
+    "id": "practice_019",
+    "sourceYear": null,
+    "subject": "Geography",
+    "topic": "Physical Geography",
+    "question_en": "What causes the Coriolis effect?",
+    "question_ta": "கோரியாலிஸ் விளைவு எதனால் ஏற்படுகிறது?",
+    "options_en": [
+      "Earth's rotation",
+      "Earth's revolution",
+      "Moonlight",
+      "Ocean tides alone"
+    ],
+    "options_ta": [
+      "பூமியின் சுழற்சி",
+      "பூமியின் சுற்றுப்பாதை இயக்கம்",
+      "நிலவொளி",
+      "கடல் அலைகள் மட்டும்"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "Earth's rotation causes moving air and water to appear deflected.",
+    "explanation_ta": "பூமியின் சுழற்சியால் நகரும் காற்றும் நீரும் திசைமாறுவது போல் தோன்றுகின்றன.",
+    "questionType": "practice",
+    "sourceNote": "Original bilingual UPSC-style practice question; not a verbatim official PYQ."
+  },
+  {
+    "id": "practice_020",
+    "sourceYear": null,
+    "subject": "Geography",
+    "topic": "Indian Geography",
+    "question_en": "The Western Ghats run parallel to which coast?",
+    "question_ta": "மேற்குத் தொடர்ச்சி மலைகள் எந்தக் கடற்கரைக்கு இணையாக உள்ளன?",
+    "options_en": [
+      "Western coast",
+      "Eastern coast",
+      "Northern coast",
+      "No coast"
+    ],
+    "options_ta": [
+      "மேற்குக் கடற்கரை",
+      "கிழக்குக் கடற்கரை",
+      "வடக்குக் கடற்கரை",
+      "எதுவுமில்லை"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "The Western Ghats broadly parallel India's western coast.",
+    "explanation_ta": "மேற்குத் தொடர்ச்சி மலைகள் இந்தியாவின் மேற்குக் கடற்கரைக்கு இணையாக அமைந்துள்ளன.",
+    "questionType": "practice",
+    "sourceNote": "Original bilingual UPSC-style practice question; not a verbatim official PYQ."
+  },
+  {
+    "id": "practice_021",
+    "sourceYear": null,
+    "subject": "Geography",
+    "topic": "Climate",
+    "question_en": "Tamil Nadu receives much of its seasonal rainfall from which monsoon?",
+    "question_ta": "தமிழ்நாட்டிற்கு பருவகால மழையின் குறிப்பிடத்தக்க பகுதி எந்தப் பருவமழையால் கிடைக்கிறது?",
+    "options_en": [
+      "Northeast monsoon",
+      "Southwest monsoon only",
+      "Western disturbances",
+      "Polar winds"
+    ],
+    "options_ta": [
+      "வடகிழக்குப் பருவமழை",
+      "தென்மேற்குப் பருவமழை மட்டும்",
+      "மேற்கத்திய இடையூறுகள்",
+      "துருவக் காற்றுகள்"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "The northeast monsoon is especially important for Tamil Nadu's rainfall.",
+    "explanation_ta": "தமிழ்நாட்டின் மழைப்பொழிவில் வடகிழக்குப் பருவமழை முக்கியப் பங்கு வகிக்கிறது.",
+    "questionType": "practice",
+    "sourceNote": "Original bilingual UPSC-style practice question; not a verbatim official PYQ."
+  },
+  {
+    "id": "practice_022",
+    "sourceYear": null,
+    "subject": "Geography",
+    "topic": "Physical Geography",
+    "question_en": "Which instrument records earthquake waves?",
+    "question_ta": "நிலநடுக்க அலைகளைப் பதிவு செய்யும் கருவி எது?",
+    "options_en": [
+      "Seismograph",
+      "Barometer",
+      "Hygrometer",
+      "Anemometer"
+    ],
+    "options_ta": [
+      "நிலநடுக்கப் பதிவுக் கருவி",
+      "காற்றழுத்தமானி",
+      "ஈரப்பதமானி",
+      "காற்றுவேகமானி"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "A seismograph records ground motion caused by earthquakes.",
+    "explanation_ta": "நிலநடுக்கத்தால் ஏற்படும் நில அதிர்வுகளை நிலநடுக்கப் பதிவுக் கருவி பதிவு செய்கிறது.",
+    "questionType": "practice",
+    "sourceNote": "Original bilingual UPSC-style practice question; not a verbatim official PYQ."
+  },
+  {
+    "id": "practice_023",
+    "sourceYear": null,
+    "subject": "Polity",
+    "topic": "Constitution",
+    "question_en": "When did the Constitution of India come into force?",
+    "question_ta": "இந்திய அரசியலமைப்பு எப்போது நடைமுறைக்கு வந்தது?",
+    "options_en": [
+      "26 January 1950",
+      "15 August 1947",
+      "26 November 1949",
+      "2 October 1950"
+    ],
+    "options_ta": [
+      "26 ஜனவரி 1950",
+      "15 ஆகஸ்ட் 1947",
+      "26 நவம்பர் 1949",
+      "2 அக்டோபர் 1950"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "The Constitution came into force on 26 January 1950.",
+    "explanation_ta": "இந்திய அரசியலமைப்பு 26 ஜனவரி 1950 அன்று நடைமுறைக்கு வந்தது.",
+    "questionType": "practice",
+    "sourceNote": "Original bilingual UPSC-style practice question; not a verbatim official PYQ."
+  },
+  {
+    "id": "practice_024",
+    "sourceYear": null,
+    "subject": "Polity",
+    "topic": "Constitution",
+    "question_en": "Who is the constitutional head of the Union Executive?",
+    "question_ta": "ஒன்றிய நிர்வாகத்தின் அரசியலமைப்புத் தலைவராக இருப்பவர் யார்?",
+    "options_en": [
+      "President",
+      "Prime Minister",
+      "Chief Justice",
+      "Speaker"
+    ],
+    "options_ta": [
+      "குடியரசுத் தலைவர்",
+      "பிரதமர்",
+      "தலைமை நீதிபதி",
+      "மக்களவைத் தலைவர்"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "The President is the constitutional head of the Union Executive.",
+    "explanation_ta": "குடியரசுத் தலைவர் ஒன்றிய நிர்வாகத்தின் அரசியலமைப்புத் தலைவராவார்.",
+    "questionType": "practice",
+    "sourceNote": "Original bilingual UPSC-style practice question; not a verbatim official PYQ."
+  },
+  {
+    "id": "practice_025",
+    "sourceYear": null,
+    "subject": "Polity",
+    "topic": "Fundamental Rights",
+    "question_en": "Which part of the Constitution contains Fundamental Rights?",
+    "question_ta": "அடிப்படை உரிமைகள் அரசியலமைப்பின் எந்தப் பகுதியில் உள்ளன?",
+    "options_en": [
+      "Part III",
+      "Part II",
+      "Part IV",
+      "Part IVA"
+    ],
+    "options_ta": [
+      "பகுதி III",
+      "பகுதி II",
+      "பகுதி IV",
+      "பகுதி IVA"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "Fundamental Rights are provided in Part III.",
+    "explanation_ta": "அடிப்படை உரிமைகள் அரசியலமைப்பின் பகுதி III-ல் வழங்கப்பட்டுள்ளன.",
+    "questionType": "practice",
+    "sourceNote": "Original bilingual UPSC-style practice question; not a verbatim official PYQ."
+  },
+  {
+    "id": "practice_026",
+    "sourceYear": null,
+    "subject": "Polity",
+    "topic": "Directive Principles",
+    "question_en": "Directive Principles of State Policy are contained in which part?",
+    "question_ta": "அரசின் வழிகாட்டு நெறிமுறைகள் எந்தப் பகுதியில் உள்ளன?",
+    "options_en": [
+      "Part IV",
+      "Part III",
+      "Part V",
+      "Part IX"
+    ],
+    "options_ta": [
+      "பகுதி IV",
+      "பகுதி III",
+      "பகுதி V",
+      "பகுதி IX"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "Directive Principles are contained in Part IV of the Constitution.",
+    "explanation_ta": "அரசின் வழிகாட்டு நெறிமுறைகள் அரசியலமைப்பின் பகுதி IV-ல் உள்ளன.",
+    "questionType": "practice",
+    "sourceNote": "Original bilingual UPSC-style practice question; not a verbatim official PYQ."
+  },
+  {
+    "id": "practice_027",
+    "sourceYear": null,
+    "subject": "Polity",
+    "topic": "Parliament",
+    "question_en": "A Money Bill can be introduced only in which House?",
+    "question_ta": "பண மசோதாவை எந்த அவையில் மட்டுமே அறிமுகப்படுத்த முடியும்?",
+    "options_en": [
+      "Lok Sabha",
+      "Rajya Sabha",
+      "Either House",
+      "Joint sitting"
+    ],
+    "options_ta": [
+      "மக்களவை",
+      "மாநிலங்களவை",
+      "இரு அவைகளிலும்",
+      "கூட்டுக் கூட்டத்தில்"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "A Money Bill can be introduced only in the Lok Sabha.",
+    "explanation_ta": "பண மசோதாவை மக்களவையில் மட்டுமே அறிமுகப்படுத்த முடியும்.",
+    "questionType": "practice",
+    "sourceNote": "Original bilingual UPSC-style practice question; not a verbatim official PYQ."
+  },
+  {
+    "id": "practice_028",
+    "sourceYear": null,
+    "subject": "Polity",
+    "topic": "Federalism",
+    "question_en": "Which body recommends the distribution of certain tax revenues between Union and States?",
+    "question_ta": "ஒன்றியத்திற்கும் மாநிலங்களுக்கும் இடையிலான சில வரி வருவாய்ப் பகிர்வைப் பரிந்துரைக்கும் அமைப்பு எது?",
+    "options_en": [
+      "Finance Commission",
+      "Election Commission",
+      "UPSC",
+      "NITI Aayog"
+    ],
+    "options_ta": [
+      "நிதி ஆணையம்",
+      "தேர்தல் ஆணையம்",
+      "UPSC",
+      "நிதி ஆயோக்"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "The Finance Commission recommends tax devolution and grants-in-aid.",
+    "explanation_ta": "வரி பகிர்வு மற்றும் மானியங்கள் குறித்து நிதி ஆணையம் பரிந்துரைக்கிறது.",
+    "questionType": "practice",
+    "sourceNote": "Original bilingual UPSC-style practice question; not a verbatim official PYQ."
+  },
+  {
+    "id": "practice_029",
+    "sourceYear": null,
+    "subject": "Polity",
+    "topic": "Constitutional Bodies",
+    "question_en": "Who appoints the Chief Election Commissioner of India?",
+    "question_ta": "இந்தியத் தலைமைத் தேர்தல் ஆணையரை நியமிப்பவர் யார்?",
+    "options_en": [
+      "President of India",
+      "Chief Justice of India",
+      "Prime Minister alone",
+      "Lok Sabha Speaker"
+    ],
+    "options_ta": [
+      "இந்தியக் குடியரசுத் தலைவர்",
+      "இந்தியத் தலைமை நீதிபதி",
+      "பிரதமர் மட்டும்",
+      "மக்களவைத் தலைவர்"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "The Chief Election Commissioner is appointed by the President under the constitutional framework.",
+    "explanation_ta": "அரசியலமைப்பு நடைமுறையின் கீழ் தலைமைத் தேர்தல் ஆணையரை குடியரசுத் தலைவர் நியமிக்கிறார்.",
+    "questionType": "practice",
+    "sourceNote": "Original bilingual UPSC-style practice question; not a verbatim official PYQ."
+  },
+  {
+    "id": "practice_030",
+    "sourceYear": null,
+    "subject": "Polity",
+    "topic": "Local Government",
+    "question_en": "The 73rd Constitutional Amendment is associated with what?",
+    "question_ta": "73-ஆவது அரசியலமைப்புத் திருத்தம் எதனுடன் தொடர்புடையது?",
+    "options_en": [
+      "Panchayati Raj",
+      "Municipalities",
+      "Anti-defection",
+      "GST"
+    ],
+    "options_ta": [
+      "பஞ்சாயத்து ராஜ்",
+      "நகராட்சிகள்",
+      "கட்சித் தாவல் தடுப்பு",
+      "GST"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "The 73rd Amendment gave constitutional status to Panchayati Raj institutions.",
+    "explanation_ta": "73-ஆவது திருத்தம் பஞ்சாயத்து ராஜ் அமைப்புகளுக்கு அரசியலமைப்பு அந்தஸ்து வழங்கியது.",
+    "questionType": "practice",
+    "sourceNote": "Original bilingual UPSC-style practice question; not a verbatim official PYQ."
+  },
+  {
+    "id": "practice_031",
+    "sourceYear": null,
+    "subject": "Polity",
+    "topic": "Local Government",
+    "question_en": "The 74th Constitutional Amendment relates mainly to what?",
+    "question_ta": "74-ஆவது அரசியலமைப்புத் திருத்தம் முக்கியமாக எதனைச் சார்ந்தது?",
+    "options_en": [
+      "Urban local bodies",
+      "Panchayats",
+      "Fundamental Duties",
+      "Emergency provisions"
+    ],
+    "options_ta": [
+      "நகர்ப்புற உள்ளாட்சி அமைப்புகள்",
+      "பஞ்சாயத்துகள்",
+      "அடிப்படைக் கடமைகள்",
+      "அவசரநிலை விதிகள்"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "The 74th Amendment concerns municipalities and urban local governance.",
+    "explanation_ta": "74-ஆவது திருத்தம் நகராட்சிகள் மற்றும் நகர்ப்புற உள்ளாட்சி நிர்வாகத்துடன் தொடர்புடையது.",
+    "questionType": "practice",
+    "sourceNote": "Original bilingual UPSC-style practice question; not a verbatim official PYQ."
+  },
+  {
+    "id": "practice_032",
+    "sourceYear": null,
+    "subject": "Economy",
+    "topic": "Basic Concepts",
+    "question_en": "GDP measures the value of what?",
+    "question_ta": "GDP எதன் மதிப்பை அளவிடுகிறது?",
+    "options_en": [
+      "Final goods and services produced within a country",
+      "Only exports",
+      "Only government revenue",
+      "Only agricultural output"
+    ],
+    "options_ta": [
+      "ஒரு நாட்டிற்குள் உற்பத்தி செய்யப்படும் இறுதி பொருட்கள் மற்றும் சேவைகள்",
+      "ஏற்றுமதி மட்டும்",
+      "அரசு வருவாய் மட்டும்",
+      "விவசாய உற்பத்தி மட்டும்"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "GDP measures the market value of final goods and services produced within a country's borders in a period.",
+    "explanation_ta": "ஒரு குறிப்பிட்ட காலத்தில் நாட்டின் எல்லைக்குள் உற்பத்தி செய்யப்படும் இறுதி பொருட்கள் மற்றும் சேவைகளின் சந்தை மதிப்பே GDP.",
+    "questionType": "practice",
+    "sourceNote": "Original bilingual UPSC-style practice question; not a verbatim official PYQ."
+  },
+  {
+    "id": "practice_033",
+    "sourceYear": null,
+    "subject": "Economy",
+    "topic": "Banking",
+    "question_en": "Which institution is India's central bank?",
+    "question_ta": "இந்தியாவின் மத்திய வங்கி எது?",
+    "options_en": [
+      "Reserve Bank of India",
+      "State Bank of India",
+      "NABARD",
+      "SEBI"
+    ],
+    "options_ta": [
+      "இந்திய ரிசர்வ் வங்கி",
+      "இந்திய ஸ்டேட் வங்கி",
+      "நபார்டு",
+      "செபி"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "The Reserve Bank of India is the country's central bank.",
+    "explanation_ta": "இந்திய ரிசர்வ் வங்கி நாட்டின் மத்திய வங்கியாகும்.",
+    "questionType": "practice",
+    "sourceNote": "Original bilingual UPSC-style practice question; not a verbatim official PYQ."
+  },
+  {
+    "id": "practice_034",
+    "sourceYear": null,
+    "subject": "Economy",
+    "topic": "Inflation",
+    "question_en": "Inflation refers to what?",
+    "question_ta": "பணவீக்கம் என்பது எதைக் குறிக்கிறது?",
+    "options_en": [
+      "A sustained rise in the general price level",
+      "A fall in population",
+      "A rise in exports only",
+      "A fall in money supply only"
+    ],
+    "options_ta": [
+      "பொது விலைவாசி தொடர்ந்து உயர்தல்",
+      "மக்கள்தொகை குறைதல்",
+      "ஏற்றுமதி மட்டும் உயர்தல்",
+      "பண அளிப்பு மட்டும் குறைதல்"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "Inflation is a sustained increase in the general price level of goods and services.",
+    "explanation_ta": "பொருட்கள் மற்றும் சேவைகளின் பொதுவான விலைகள் தொடர்ந்து உயர்வதே பணவீக்கம்.",
+    "questionType": "practice",
+    "sourceNote": "Original bilingual UPSC-style practice question; not a verbatim official PYQ."
+  },
+  {
+    "id": "practice_035",
+    "sourceYear": null,
+    "subject": "Economy",
+    "topic": "Public Finance",
+    "question_en": "A fiscal deficit broadly occurs when what happens?",
+    "question_ta": "நிதிப் பற்றாக்குறை பொதுவாக எப்போது ஏற்படுகிறது?",
+    "options_en": [
+      "Total expenditure exceeds total receipts excluding borrowings",
+      "Exports exceed imports",
+      "Tax revenue exceeds spending",
+      "Savings exceed investment"
+    ],
+    "options_ta": [
+      "கடன்களைத் தவிர்த்த மொத்த வருவாயை மொத்தச் செலவு மீறும்போது",
+      "ஏற்றுமதி இறக்குமதியை மீறும்போது",
+      "வரி வருவாய் செலவை மீறும்போது",
+      "சேமிப்பு முதலீட்டை மீறும்போது"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "Fiscal deficit broadly represents the government's borrowing requirement.",
+    "explanation_ta": "நிதிப் பற்றாக்குறை என்பது பொதுவாக அரசின் கடன் தேவை அளவைக் குறிக்கிறது.",
+    "questionType": "practice",
+    "sourceNote": "Original bilingual UPSC-style practice question; not a verbatim official PYQ."
+  },
+  {
+    "id": "practice_036",
+    "sourceYear": null,
+    "subject": "Economy",
+    "topic": "Banking",
+    "question_en": "What is the main role of the Monetary Policy Committee?",
+    "question_ta": "பணவியல் கொள்கைக் குழுவின் முக்கியப் பணி என்ன?",
+    "options_en": [
+      "Setting the policy repo rate to achieve the inflation target",
+      "Preparing the Union Budget",
+      "Collecting income tax",
+      "Regulating stock exchanges"
+    ],
+    "options_ta": [
+      "பணவீக்க இலக்கை அடைய கொள்கை ரெப்போ விகிதத்தை நிர்ணயித்தல்",
+      "மத்திய பட்ஜெட்டைத் தயாரித்தல்",
+      "வருமான வரி வசூலித்தல்",
+      "பங்குச் சந்தைகளை ஒழுங்குபடுத்துதல்"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "The MPC sets the policy rate framework to maintain price stability while keeping growth in mind.",
+    "explanation_ta": "விலை நிலைத்தன்மையைப் பேணியும் வளர்ச்சியைக் கருத்தில் கொண்டும் கொள்கை வட்டி விகிதத்தை MPC நிர்ணயிக்கிறது.",
+    "questionType": "practice",
+    "sourceNote": "Original bilingual UPSC-style practice question; not a verbatim official PYQ."
+  },
+  {
+    "id": "practice_037",
+    "sourceYear": null,
+    "subject": "Economy",
+    "topic": "External Sector",
+    "question_en": "What does a trade deficit mean?",
+    "question_ta": "வர்த்தகப் பற்றாக்குறை என்பது என்ன?",
+    "options_en": [
+      "Imports of goods exceed exports of goods",
+      "Exports exceed imports",
+      "Government spending exceeds taxes",
+      "Savings exceed investment"
+    ],
+    "options_ta": [
+      "பொருட்களின் இறக்குமதி ஏற்றுமதியை விட அதிகம்",
+      "ஏற்றுமதி இறக்குமதியை விட அதிகம்",
+      "அரசுச் செலவு வரியை விட அதிகம்",
+      "சேமிப்பு முதலீட்டை விட அதிகம்"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "A merchandise trade deficit occurs when the value of goods imports exceeds goods exports.",
+    "explanation_ta": "பொருட்களின் இறக்குமதி மதிப்பு ஏற்றுமதி மதிப்பை விட அதிகமாக இருந்தால் வர்த்தகப் பற்றாக்குறை ஏற்படுகிறது.",
+    "questionType": "practice",
+    "sourceNote": "Original bilingual UPSC-style practice question; not a verbatim official PYQ."
+  },
+  {
+    "id": "practice_038",
+    "sourceYear": null,
+    "subject": "Economy",
+    "topic": "Agriculture",
+    "question_en": "Which institution is primarily associated with rural agricultural and development finance?",
+    "question_ta": "கிராமப்புற வேளாண்மை மற்றும் வளர்ச்சி நிதியுடன் முதன்மையாகத் தொடர்புடைய அமைப்பு எது?",
+    "options_en": [
+      "NABARD",
+      "SEBI",
+      "IRDAI",
+      "TRAI"
+    ],
+    "options_ta": [
+      "நபார்டு",
+      "செபி",
+      "IRDAI",
+      "TRAI"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "NABARD supports and promotes agriculture and rural development finance.",
+    "explanation_ta": "வேளாண்மை மற்றும் கிராமப்புற வளர்ச்சி நிதியை நபார்டு ஆதரித்து ஊக்குவிக்கிறது.",
+    "questionType": "practice",
+    "sourceNote": "Original bilingual UPSC-style practice question; not a verbatim official PYQ."
+  },
+  {
+    "id": "practice_039",
+    "sourceYear": null,
+    "subject": "Environment",
+    "topic": "Ecology",
+    "question_en": "Which organisms are primary producers in most ecosystems?",
+    "question_ta": "பெரும்பாலான சூழலமைப்புகளில் முதன்மை உற்பத்தியாளர்கள் யாவர்?",
+    "options_en": [
+      "Green plants",
+      "Carnivores",
+      "Fungi only",
+      "Top predators"
+    ],
+    "options_ta": [
+      "பசுமைத் தாவரங்கள்",
+      "ஊனுண்ணிகள்",
+      "பூஞ்சைகள் மட்டும்",
+      "உச்ச வேட்டையாடிகள்"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "Green plants convert solar energy into chemical energy through photosynthesis.",
+    "explanation_ta": "பசுமைத் தாவரங்கள் ஒளிச்சேர்க்கை மூலம் சூரிய ஆற்றலை வேதியியல் ஆற்றலாக மாற்றுகின்றன.",
+    "questionType": "practice",
+    "sourceNote": "Original bilingual UPSC-style practice question; not a verbatim official PYQ."
+  },
+  {
+    "id": "practice_040",
+    "sourceYear": null,
+    "subject": "Environment",
+    "topic": "Biodiversity",
+    "question_en": "A species found naturally only in a particular region is called what?",
+    "question_ta": "ஒரு குறிப்பிட்ட பகுதியில் மட்டுமே இயற்கையாகக் காணப்படும் இனம் எவ்வாறு அழைக்கப்படுகிறது?",
+    "options_en": [
+      "Endemic species",
+      "Invasive species",
+      "Cosmopolitan species",
+      "Domestic species"
+    ],
+    "options_ta": [
+      "அந்தப் பகுதிக்கே உரிய இனம்",
+      "ஆக்கிரமிப்பு இனம்",
+      "உலகளாவிய இனம்",
+      "வளர்ப்பு இனம்"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "An endemic species is native to and restricted to a particular geographic area.",
+    "explanation_ta": "ஒரு குறிப்பிட்ட புவியியல் பகுதிக்கே இயல்பாக உரியதும் அங்கே மட்டுமே காணப்படுவதும் அந்தப் பகுதிக்கே உரிய இனமாகும்.",
+    "questionType": "practice",
+    "sourceNote": "Original bilingual UPSC-style practice question; not a verbatim official PYQ."
+  },
+  {
+    "id": "practice_041",
+    "sourceYear": null,
+    "subject": "Environment",
+    "topic": "Climate Change",
+    "question_en": "Which gas is the largest contributor to human-caused global warming?",
+    "question_ta": "மனிதச் செயல்களால் ஏற்படும் புவி வெப்பமாதலுக்கு மிகப்பெரிய பங்களிப்பை வழங்கும் வாயு எது?",
+    "options_en": [
+      "Carbon dioxide",
+      "Helium",
+      "Neon",
+      "Hydrogen"
+    ],
+    "options_ta": [
+      "கார்பன் டை ஆக்சைடு",
+      "ஹீலியம்",
+      "நியான்",
+      "ஹைட்ரஜன்"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "Carbon dioxide is the largest contributor among long-lived greenhouse gases from human activities.",
+    "explanation_ta": "மனிதச் செயல்களால் வெளியிடப்படும் நீண்டகால பசுமைக்குடில் வாயுக்களில் கார்பன் டை ஆக்சைடு மிகப்பெரிய பங்களிப்பை வழங்குகிறது.",
+    "questionType": "practice",
+    "sourceNote": "Original bilingual UPSC-style practice question; not a verbatim official PYQ."
+  },
+  {
+    "id": "practice_042",
+    "sourceYear": null,
+    "subject": "Environment",
+    "topic": "Conservation",
+    "question_en": "The IUCN Red List primarily assesses what?",
+    "question_ta": "IUCN சிவப்புப் பட்டியல் முதன்மையாக எதை மதிப்பிடுகிறது?",
+    "options_en": [
+      "Extinction risk of species",
+      "Daily weather",
+      "National income",
+      "Ocean shipping routes"
+    ],
+    "options_ta": [
+      "உயிரினங்களின் அழிவுக்கான அபாயம்",
+      "தினசரி வானிலை",
+      "தேசிய வருமானம்",
+      "கடல் கப்பல் வழித்தடங்கள்"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "The IUCN Red List assesses the global extinction risk of species.",
+    "explanation_ta": "உயிரினங்களின் உலகளாவிய அழிவு அபாயத்தை IUCN சிவப்புப் பட்டியல் மதிப்பிடுகிறது.",
+    "questionType": "practice",
+    "sourceNote": "Original bilingual UPSC-style practice question; not a verbatim official PYQ."
+  },
+  {
+    "id": "practice_043",
+    "sourceYear": null,
+    "subject": "Environment",
+    "topic": "Pollution",
+    "question_en": "Eutrophication of water bodies is commonly caused by excess what?",
+    "question_ta": "நீர்நிலைகளில் மிகை ஊட்டச்சத்து சேர்தல் பொதுவாக எதன் அதிகரிப்பால் ஏற்படுகிறது?",
+    "options_en": [
+      "Nitrogen and phosphorus nutrients",
+      "Dissolved oxygen",
+      "Sand particles",
+      "Pure water"
+    ],
+    "options_ta": [
+      "நைட்ரஜன் மற்றும் பாஸ்பரஸ் ஊட்டச்சத்துகள்",
+      "கரைந்த ஆக்சிஜன்",
+      "மணல் துகள்கள்",
+      "தூய நீர்"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "Excess nutrients can trigger algal blooms and reduce oxygen in water.",
+    "explanation_ta": "அதிகப்படியான ஊட்டச்சத்துகள் பாசிப் பெருக்கத்தை ஏற்படுத்தி நீரில் ஆக்சிஜன் அளவைக் குறைக்கலாம்.",
+    "questionType": "practice",
+    "sourceNote": "Original bilingual UPSC-style practice question; not a verbatim official PYQ."
+  },
+  {
+    "id": "practice_044",
+    "sourceYear": null,
+    "subject": "Environment",
+    "topic": "International Agreements",
+    "question_en": "The Paris Agreement is primarily related to what?",
+    "question_ta": "பாரிஸ் ஒப்பந்தம் முதன்மையாக எதனுடன் தொடர்புடையது?",
+    "options_en": [
+      "Climate change",
+      "Ozone depletion",
+      "Wetland conservation",
+      "International trade"
+    ],
+    "options_ta": [
+      "காலநிலை மாற்றம்",
+      "ஓசோன் சிதைவு",
+      "ஈரநிலப் பாதுகாப்பு",
+      "சர்வதேச வர்த்தகம்"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "The Paris Agreement aims to strengthen the global response to climate change.",
+    "explanation_ta": "காலநிலை மாற்றத்திற்கான உலகளாவிய நடவடிக்கையை வலுப்படுத்துவதே பாரிஸ் ஒப்பந்தத்தின் நோக்கம்.",
+    "questionType": "practice",
+    "sourceNote": "Original bilingual UPSC-style practice question; not a verbatim official PYQ."
+  },
+  {
+    "id": "practice_045",
+    "sourceYear": null,
+    "subject": "Environment",
+    "topic": "Protected Areas",
+    "question_en": "A biosphere reserve is intended to promote what?",
+    "question_ta": "உயிர்க்கோளக் காப்பகம் எதனை ஊக்குவிக்க வடிவமைக்கப்பட்டுள்ளது?",
+    "options_en": [
+      "Conservation with sustainable use",
+      "Only urban construction",
+      "Only mining",
+      "Only commercial fishing"
+    ],
+    "options_ta": [
+      "நிலையான பயன்பாட்டுடன் பாதுகாப்பு",
+      "நகரக் கட்டுமானம் மட்டும்",
+      "சுரங்கத் தொழில் மட்டும்",
+      "வணிக மீன்பிடி மட்டும்"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "Biosphere reserves combine biodiversity conservation with sustainable development.",
+    "explanation_ta": "உயிர்க்கோளக் காப்பகங்கள் உயிரினப் பல்வகைமைக் காப்பையும் நிலையான வளர்ச்சியையும் இணைக்கின்றன.",
+    "questionType": "practice",
+    "sourceNote": "Original bilingual UPSC-style practice question; not a verbatim official PYQ."
+  },
+  {
+    "id": "practice_046",
+    "sourceYear": null,
+    "subject": "Science & Technology",
+    "topic": "Space",
+    "question_en": "Which organisation is India's national space agency?",
+    "question_ta": "இந்தியாவின் தேசிய விண்வெளி அமைப்பு எது?",
+    "options_en": [
+      "ISRO",
+      "DRDO",
+      "BARC",
+      "CSIR"
+    ],
+    "options_ta": [
+      "இஸ்ரோ",
+      "DRDO",
+      "BARC",
+      "CSIR"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "ISRO is India's national space agency.",
+    "explanation_ta": "இஸ்ரோ இந்தியாவின் தேசிய விண்வெளி அமைப்பாகும்.",
+    "questionType": "practice",
+    "sourceNote": "Original bilingual UPSC-style practice question; not a verbatim official PYQ."
+  },
+  {
+    "id": "practice_047",
+    "sourceYear": null,
+    "subject": "Science & Technology",
+    "topic": "Biology",
+    "question_en": "Which cell organelle is known as the powerhouse of the cell?",
+    "question_ta": "செல்லின் ஆற்றல் மையம் என்று அழைக்கப்படும் நுண்ணுறுப்பு எது?",
+    "options_en": [
+      "Mitochondrion",
+      "Ribosome",
+      "Golgi apparatus",
+      "Lysosome"
+    ],
+    "options_ta": [
+      "மைட்டோகாண்ட்ரியா",
+      "ரைபோசோம்",
+      "கோல்கை உடலம்",
+      "லைசோசோம்"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "Mitochondria generate much of the ATP used by eukaryotic cells.",
+    "explanation_ta": "யூகேரியோட்டிக் செல்கள் பயன்படுத்தும் ATP ஆற்றலில் பெரும்பகுதியை மைட்டோகாண்ட்ரியா உருவாக்குகிறது.",
+    "questionType": "practice",
+    "sourceNote": "Original bilingual UPSC-style practice question; not a verbatim official PYQ."
+  },
+  {
+    "id": "practice_048",
+    "sourceYear": null,
+    "subject": "Science & Technology",
+    "topic": "Biotechnology",
+    "question_en": "DNA primarily carries what?",
+    "question_ta": "DNA முதன்மையாக எதனைத் தாங்குகிறது?",
+    "options_en": [
+      "Genetic information",
+      "Digestive enzymes",
+      "Oxygen in blood",
+      "Electrical impulses"
+    ],
+    "options_ta": [
+      "மரபணுத் தகவல்",
+      "செரிமான நொதிகள்",
+      "இரத்தத்தில் ஆக்சிஜன்",
+      "மின்தூண்டல்கள்"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "DNA stores hereditary information in living organisms.",
+    "explanation_ta": "உயிரினங்களில் மரபுரிமைத் தகவலை DNA சேமிக்கிறது.",
+    "questionType": "practice",
+    "sourceNote": "Original bilingual UPSC-style practice question; not a verbatim official PYQ."
+  },
+  {
+    "id": "practice_049",
+    "sourceYear": null,
+    "subject": "Science & Technology",
+    "topic": "Health Science",
+    "question_en": "Which blood cells help in clotting?",
+    "question_ta": "இரத்தம் உறைவதற்கு உதவும் இரத்த அணுக்கள் எவை?",
+    "options_en": [
+      "Platelets",
+      "Red blood cells",
+      "Neurons",
+      "Lymphocytes only"
+    ],
+    "options_ta": [
+      "இரத்தத் தட்டுகள்",
+      "சிவப்பு இரத்த அணுக்கள்",
+      "நரம்பணுக்கள்",
+      "லிம்போசைட்டுகள் மட்டும்"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "Platelets play a key role in blood clot formation.",
+    "explanation_ta": "இரத்தம் உறைவதில் இரத்தத் தட்டுகள் முக்கியப் பங்கு வகிக்கின்றன.",
+    "questionType": "practice",
+    "sourceNote": "Original bilingual UPSC-style practice question; not a verbatim official PYQ."
+  },
+  {
+    "id": "practice_050",
+    "sourceYear": null,
+    "subject": "Science & Technology",
+    "topic": "Physics",
+    "question_en": "Which type of lens is commonly used to correct myopia?",
+    "question_ta": "கிட்டப்பார்வையைச் சரிசெய்ய பொதுவாக எந்த வகை வில்லைப் பயன்படுத்துகின்றனர்?",
+    "options_en": [
+      "Concave lens",
+      "Convex lens",
+      "Cylindrical mirror",
+      "Plane glass"
+    ],
+    "options_ta": [
+      "குழிவில்லை",
+      "குவிவில்லை",
+      "உருளை ஆடி",
+      "தட்டைக் கண்ணாடி"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "A concave lens diverges incoming light and helps focus the image on the retina.",
+    "explanation_ta": "குழிவில்லை ஒளிக்கதிர்களை விரித்து விழித்திரையில் பிம்பம் சரியாக அமைய உதவுகிறது.",
+    "questionType": "practice",
+    "sourceNote": "Original bilingual UPSC-style practice question; not a verbatim official PYQ."
+  },
+  {
+    "id": "practice_051",
+    "sourceYear": null,
+    "subject": "Science & Technology",
+    "topic": "Digital Technology",
+    "question_en": "What does URL stand for?",
+    "question_ta": "URL என்பதன் விரிவாக்கம் என்ன?",
+    "options_en": [
+      "Uniform Resource Locator",
+      "Universal Record Link",
+      "United Routing Language",
+      "User Reference List"
+    ],
+    "options_ta": [
+      "Uniform Resource Locator",
+      "Universal Record Link",
+      "United Routing Language",
+      "User Reference List"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "A URL is the address used to locate a resource on the internet.",
+    "explanation_ta": "இணையத்தில் ஒரு வளத்தின் முகவரியைக் குறிக்க URL பயன்படுகிறது.",
+    "questionType": "practice",
+    "sourceNote": "Original bilingual UPSC-style practice question; not a verbatim official PYQ."
+  },
+  {
+    "id": "practice_052",
+    "sourceYear": null,
+    "subject": "Science & Technology",
+    "topic": "Energy",
+    "question_en": "Solar photovoltaic cells convert sunlight into what?",
+    "question_ta": "சூரிய ஒளி மின்னழுத்த மின்கலங்கள் சூரிய ஒளியை எதனாக மாற்றுகின்றன?",
+    "options_en": [
+      "Electrical energy",
+      "Sound energy",
+      "Nuclear energy",
+      "Chemical fuel directly"
+    ],
+    "options_ta": [
+      "மின்சார ஆற்றல்",
+      "ஒலி ஆற்றல்",
+      "அணு ஆற்றல்",
+      "நேரடியாக வேதியியல் எரிபொருள்"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "Photovoltaic cells convert light directly into electrical energy.",
+    "explanation_ta": "ஒளிமின்னழுத்த மின்கலங்கள் ஒளியை நேரடியாக மின்சார ஆற்றலாக மாற்றுகின்றன.",
+    "questionType": "practice",
+    "sourceNote": "Original bilingual UPSC-style practice question; not a verbatim official PYQ."
+  },
+  {
+    "id": "practice_053",
+    "sourceYear": null,
+    "subject": "Art & Culture",
+    "topic": "Architecture",
+    "question_en": "The Great Stupa at Sanchi is primarily associated with which tradition?",
+    "question_ta": "சாஞ்சியில் உள்ள பெரிய ஸ்தூபி எந்த மரபுடன் தொடர்புடையது?",
+    "options_en": [
+      "Buddhism",
+      "Jainism",
+      "Zoroastrianism",
+      "Sikhism"
+    ],
+    "options_ta": [
+      "புத்தம்",
+      "சமணம்",
+      "சொராஸ்டிரியம்",
+      "சீக்கியம்"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "The Sanchi Stupa is an important Buddhist monument.",
+    "explanation_ta": "சாஞ்சி ஸ்தூபி முக்கியமான புத்தமத நினைவுச்சின்னமாகும்.",
+    "questionType": "practice",
+    "sourceNote": "Original bilingual UPSC-style practice question; not a verbatim official PYQ."
+  },
+  {
+    "id": "practice_054",
+    "sourceYear": null,
+    "subject": "Art & Culture",
+    "topic": "Classical Dance",
+    "question_en": "Bharatanatyam is traditionally associated with which Indian state?",
+    "question_ta": "பரதநாட்டியம் பாரம்பரியமாக எந்த இந்திய மாநிலத்துடன் தொடர்புடையது?",
+    "options_en": [
+      "Tamil Nadu",
+      "Punjab",
+      "Assam",
+      "Himachal Pradesh"
+    ],
+    "options_ta": [
+      "தமிழ்நாடு",
+      "பஞ்சாப்",
+      "அசாம்",
+      "இமாச்சலப் பிரதேசம்"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "Bharatanatyam developed in the Tamil region and is strongly associated with Tamil Nadu.",
+    "explanation_ta": "பரதநாட்டியம் தமிழ்ப் பகுதியில் வளர்ந்து தமிழ்நாட்டுடன் நெருங்கிய தொடர்புடையது.",
+    "questionType": "practice",
+    "sourceNote": "Original bilingual UPSC-style practice question; not a verbatim official PYQ."
+  },
+  {
+    "id": "practice_055",
+    "sourceYear": null,
+    "subject": "Art & Culture",
+    "topic": "Literature",
+    "question_en": "Sangam literature is associated with which language?",
+    "question_ta": "சங்க இலக்கியம் எந்த மொழியுடன் தொடர்புடையது?",
+    "options_en": [
+      "Tamil",
+      "Sanskrit",
+      "Pali",
+      "Persian"
+    ],
+    "options_ta": [
+      "தமிழ்",
+      "சமஸ்கிருதம்",
+      "பாளி",
+      "பாரசீகம்"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "Sangam literature is a major body of early classical Tamil poetry.",
+    "explanation_ta": "சங்க இலக்கியம் தொடக்ககால செம்மொழித் தமிழ் கவிதைகளின் முக்கியத் தொகுப்பாகும்.",
+    "questionType": "practice",
+    "sourceNote": "Original bilingual UPSC-style practice question; not a verbatim official PYQ."
+  },
+  {
+    "id": "practice_056",
+    "sourceYear": null,
+    "subject": "Art & Culture",
+    "topic": "Architecture",
+    "question_en": "The Brihadeeswarar Temple at Thanjavur was built under which dynasty?",
+    "question_ta": "தஞ்சைப் பெரிய கோவிலை எந்த வம்சத்தினர் கட்டினர்?",
+    "options_en": [
+      "Chola",
+      "Pallava",
+      "Chera",
+      "Gupta"
+    ],
+    "options_ta": [
+      "சோழர்",
+      "பல்லவர்",
+      "சேரர்",
+      "குப்தர்"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "Rajaraja Chola I commissioned the Brihadeeswarar Temple.",
+    "explanation_ta": "ராஜராஜ சோழன் முதலாம் தஞ்சைப் பெரிய கோவிலைக் கட்டுவித்தார்.",
+    "questionType": "practice",
+    "sourceNote": "Original bilingual UPSC-style practice question; not a verbatim official PYQ."
+  },
+  {
+    "id": "practice_057",
+    "sourceYear": null,
+    "subject": "Art & Culture",
+    "topic": "UNESCO Heritage",
+    "question_en": "The Ajanta caves are especially famous for what?",
+    "question_ta": "அஜந்தா குகைகள் குறிப்பாக எதற்காகப் புகழ்பெற்றவை?",
+    "options_en": [
+      "Buddhist paintings and sculptures",
+      "Roman mosaics",
+      "Mughal gardens",
+      "Modern steel structures"
+    ],
+    "options_ta": [
+      "புத்த ஓவியங்கள் மற்றும் சிற்பங்கள்",
+      "ரோமானிய மொசைக்",
+      "முகலாயத் தோட்டங்கள்",
+      "நவீன எஃகுக் கட்டமைப்புகள்"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "Ajanta is renowned for its Buddhist murals and rock-cut architecture.",
+    "explanation_ta": "அஜந்தா புத்தமதச் சுவரோவியங்கள் மற்றும் குடைவரைக் கட்டிடக்கலைக்குப் புகழ்பெற்றது.",
+    "questionType": "practice",
+    "sourceNote": "Original bilingual UPSC-style practice question; not a verbatim official PYQ."
+  },
+  {
+    "id": "practice_058",
+    "sourceYear": null,
+    "subject": "Art & Culture",
+    "topic": "Music",
+    "question_en": "Which instrument is commonly associated with Hindustani classical music?",
+    "question_ta": "இந்துஸ்தானி செவ்வியல் இசையுடன் பொதுவாகத் தொடர்புடைய கருவி எது?",
+    "options_en": [
+      "Sitar",
+      "Nadaswaram",
+      "Veena only",
+      "Thavil"
+    ],
+    "options_ta": [
+      "சிதார்",
+      "நாதஸ்வரம்",
+      "வீணை மட்டும்",
+      "தவில்"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "The sitar is a prominent plucked string instrument in Hindustani music.",
+    "explanation_ta": "சிதார் இந்துஸ்தானி இசையில் முக்கியமான நரம்புக் கருவியாகும்.",
+    "questionType": "practice",
+    "sourceNote": "Original bilingual UPSC-style practice question; not a verbatim official PYQ."
+  },
+  {
+    "id": "practice_059",
+    "sourceYear": null,
+    "subject": "Art & Culture",
+    "topic": "Festivals",
+    "question_en": "Onam is a major festival of which state?",
+    "question_ta": "ஓணம் எந்த மாநிலத்தின் முக்கியத் திருவிழா?",
+    "options_en": [
+      "Kerala",
+      "Gujarat",
+      "Bihar",
+      "Manipur"
+    ],
+    "options_ta": [
+      "கேரளா",
+      "குஜராத்",
+      "பீகார்",
+      "மணிப்பூர்"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "Onam is widely celebrated in Kerala.",
+    "explanation_ta": "ஓணம் கேரளாவில் பரவலாகக் கொண்டாடப்படுகிறது.",
+    "questionType": "practice",
+    "sourceNote": "Original bilingual UPSC-style practice question; not a verbatim official PYQ."
+  },
+  {
+    "id": "practice_060",
+    "sourceYear": null,
+    "subject": "History",
+    "topic": "Modern India",
+    "question_en": "Who was the first President of independent India?",
+    "question_ta": "சுதந்திர இந்தியாவின் முதல் குடியரசுத் தலைவர் யார்?",
+    "options_en": [
+      "Rajendra Prasad",
+      "S. Radhakrishnan",
+      "Zakir Husain",
+      "V. V. Giri"
+    ],
+    "options_ta": [
+      "ராஜேந்திர பிரசாத்",
+      "எஸ். ராதாகிருஷ்ணன்",
+      "ஜாகிர் உசேன்",
+      "வி.வி. கிரி"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "Dr. Rajendra Prasad served as India's first President.",
+    "explanation_ta": "டாக்டர் ராஜேந்திர பிரசாத் இந்தியாவின் முதல் குடியரசுத் தலைவராகப் பணியாற்றினார்.",
+    "questionType": "practice",
+    "sourceNote": "Original bilingual UPSC-style practice question; not a verbatim official PYQ."
+  },
+  {
+    "id": "practice_061",
+    "sourceYear": null,
+    "subject": "Polity",
+    "topic": "Constitution",
+    "question_en": "Who was the Chairman of the Drafting Committee of the Constituent Assembly?",
+    "question_ta": "அரசியலமைப்பு நிர்ணய சபையின் வரைவுக் குழுத் தலைவர் யார்?",
+    "options_en": [
+      "B. R. Ambedkar",
+      "Rajendra Prasad",
+      "Jawaharlal Nehru",
+      "Sardar Patel"
+    ],
+    "options_ta": [
+      "பி.ஆர். அம்பேத்கர்",
+      "ராஜேந்திர பிரசாத்",
+      "ஜவஹர்லால் நேரு",
+      "சர்தார் படேல்"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "Dr. B. R. Ambedkar chaired the Drafting Committee.",
+    "explanation_ta": "டாக்டர் பி.ஆர். அம்பேத்கர் அரசியலமைப்பு வரைவுக் குழுவின் தலைவராக இருந்தார்.",
+    "questionType": "practice",
+    "sourceNote": "Original bilingual UPSC-style practice question; not a verbatim official PYQ."
+  },
+  {
+    "id": "practice_062",
+    "sourceYear": null,
+    "subject": "Geography",
+    "topic": "Indian Geography",
+    "question_en": "Which is the highest mountain peak located entirely within India?",
+    "question_ta": "முழுமையாக இந்திய எல்லைக்குள் அமைந்துள்ள மிக உயரமான மலைச்சிகரம் எது?",
+    "options_en": [
+      "Nanda Devi",
+      "K2",
+      "Kangchenjunga",
+      "Anamudi"
+    ],
+    "options_ta": [
+      "நந்தா தேவி",
+      "K2",
+      "காஞ்சன்ஜங்கா",
+      "ஆனைமுடி"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "Nanda Devi is the highest peak located entirely within India; Kangchenjunga lies on the India-Nepal border.",
+    "explanation_ta": "இந்திய எல்லைக்குள் முழுமையாக அமைந்துள்ள உயரமான சிகரம் நந்தா தேவி; காஞ்சன்ஜங்கா இந்தியா-நேபாள எல்லையில் உள்ளது.",
+    "questionType": "practice",
+    "sourceNote": "Original bilingual UPSC-style practice question; not a verbatim official PYQ."
+  },
+  {
+    "id": "practice_063",
+    "sourceYear": null,
+    "subject": "Economy",
+    "topic": "Taxation",
+    "question_en": "GST in India is best described as what kind of tax?",
+    "question_ta": "இந்தியாவில் GST எந்த வகை வரியாகும்?",
+    "options_en": [
+      "Destination-based indirect tax",
+      "Direct tax on income",
+      "Tax only on exports",
+      "Wealth tax"
+    ],
+    "options_ta": [
+      "நுகர்வு இடத்தை அடிப்படையாகக் கொண்ட மறைமுக வரி",
+      "வருமானத்தின் மீதான நேரடி வரி",
+      "ஏற்றுமதிக்கு மட்டும் வரி",
+      "செல்வ வரி"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "GST is a destination-based indirect tax on the supply of goods and services.",
+    "explanation_ta": "பொருட்கள் மற்றும் சேவைகளின் வழங்கலுக்கு விதிக்கப்படும் நுகர்வு இடத்தை அடிப்படையாகக் கொண்ட மறைமுக வரியே GST.",
+    "questionType": "practice",
+    "sourceNote": "Original bilingual UPSC-style practice question; not a verbatim official PYQ."
+  },
+  {
+    "id": "practice_064",
+    "sourceYear": null,
+    "subject": "Environment",
+    "topic": "Ozone",
+    "question_en": "The ozone layer is mainly found in which atmospheric layer?",
+    "question_ta": "ஓசோன் படலம் முக்கியமாக வளிமண்டலத்தின் எந்த அடுக்கில் உள்ளது?",
+    "options_en": [
+      "Stratosphere",
+      "Troposphere",
+      "Mesosphere",
+      "Exosphere"
+    ],
+    "options_ta": [
+      "அடுக்கு மண்டலம்",
+      "அடிவளிமண்டலம்",
+      "இடை மண்டலம்",
+      "வெளிமண்டலம்"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "Most atmospheric ozone is concentrated in the stratosphere.",
+    "explanation_ta": "வளிமண்டல ஓசோனின் பெரும்பகுதி அடுக்கு மண்டலத்தில் செறிந்துள்ளது.",
+    "questionType": "practice",
+    "sourceNote": "Original bilingual UPSC-style practice question; not a verbatim official PYQ."
+  },
+  {
+    "id": "practice_065",
+    "sourceYear": null,
+    "subject": "Science & Technology",
+    "topic": "Space",
+    "question_en": "What is the main purpose of a satellite in geostationary orbit?",
+    "question_ta": "புவிநிலைச் சுற்றுப்பாதையில் உள்ள செயற்கைக்கோளின் முக்கியப் பயன்பாடு என்ன?",
+    "options_en": [
+      "To appear fixed over one point on Earth",
+      "To pass over both poles every orbit",
+      "To land on the Moon",
+      "To travel beyond the Solar System"
+    ],
+    "options_ta": [
+      "பூமியின் ஒரு குறிப்பிட்ட இடத்திற்கு மேலே நிலையாகத் தோன்றுதல்",
+      "ஒவ்வொரு சுற்றிலும் இரு துருவங்களையும் கடத்தல்",
+      "நிலவில் தரையிறங்குதல்",
+      "சூரியக் குடும்பத்திற்கு வெளியே செல்லுதல்"
+    ],
+    "answerIndex": 0,
+    "explanation_en": "A geostationary satellite matches Earth's rotation and appears fixed over the equator.",
+    "explanation_ta": "புவிநிலைச் செயற்கைக்கோள் பூமியின் சுழற்சியுடன் ஒத்திசைந்து நிலநடுக்கோட்டின் மேலே நிலையாகத் தோன்றுகிறது.",
+    "questionType": "practice",
+    "sourceNote": "Original bilingual UPSC-style practice question; not a verbatim official PYQ."
+  }
+]

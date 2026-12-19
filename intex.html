@@ -1,0 +1,1521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UPSC MATE</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f0f4ff;
+            margin: 0;
+            text-align: center;
+        }
+
+        header {
+            background: #173b70;
+            color: white;
+            padding: 25px;
+        }
+
+        h1 {
+            margin: 0;
+        }
+
+        .container {
+            padding: 25px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            margin: 15px auto;
+            max-width: 400px;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px #cccccc;
+        }
+
+        button {
+            background: #173b70;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+        .progress-container {
+            width: 100%;
+            height: 15px;
+            background: #ddd;
+            border-radius: 20px;
+            overflow: hidden;
+            margin: 15px 0;
+        }
+
+        #progressBar {
+            width: 0%;
+            height: 100%;
+            background: #16a34a;
+            border-radius: 20px;
+            transition: width 0.5s ease;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+
+        <h1>UPSC MATE</h1>
+        <p data-en="Your UPSC Preparation Partner" data-ta="உங்கள் UPSC தயாரிப்புக்கான துணை">Your UPSC Preparation Partner</p>
+        <button onclick="changeLanguage('ta')">தமிழ்</button>
+        <button onclick="changeLanguage('en')">English</button>
+    </header>
+
+    <div class="container">
+
+        <h2 data-en="Welcome Aspirant!" data-ta="வரவேற்கிறோம் மாணவரே!">Welcome Aspirant!</h2>
+        <p>உங்கள் UPSC பயணம் இங்கே தொடங்குகிறது.</p>
+
+        <div class="card">
+            <h3 data-en="📚 Study Planner" data-ta="📚 படிப்பு திட்டம்">📚 Study Planner</h3>
+            <p data-en="Plan your daily studies." data-ta="உங்கள் தினசரி படிப்பைத் திட்டமிடுங்கள்.">Plan your daily studies.</p>
+            <button data-en="Open" data-ta="திற">Open</button>
+        </div>
+
+        <div class="card">
+    <h3 data-en="📝 Notes" data-ta="📝 குறிப்புகள்">
+        📝 Notes
+    </h3>
+
+    <p data-en="Organize your study notes."
+       data-ta="உங்கள் படிப்புக் குறிப்புகளை ஒழுங்குபடுத்துங்கள்.">
+        Organize your study notes.
+    </p>
+
+    <button onclick="showNotes()"
+        data-en="Open Notes"
+        data-ta="குறிப்புகளைத் திற">
+        Open Notes
+    </button>
+</div>
+
+         <div class="card">
+    <h3 data-en="🧠 Daily Quiz" data-ta="🧠 தினசரி வினாடி வினா">
+        🧠 Daily Quiz
+    </h3>
+
+    <p data-en="Test your knowledge."
+       data-ta="உங்கள் அறிவைச் சோதித்துப் பாருங்கள்.">
+        Test your knowledge.
+    </p>
+
+    <button onclick="startQuiz()"
+        data-en="Start Quiz"
+        data-ta="வினாடி வினாவைத் தொடங்கு">
+        Start Quiz
+    </button>
+</div>
+
+<div id="quizArea" style="display:none;">
+    <h2 data-en="Daily Quiz" data-ta="தினசரி வினாடி வினா">
+        Daily Quiz
+    </h2>
+    <div id="questionContainer"></div>
+</div>
+
+    </div>
+
+<section class="container">
+    <h2 data-en="UPSC MATE Dashboard" data-ta="UPSC MATE முகப்புப் பலகை">UPSC MATE Dashboard</h2>
+
+     <div class="card">
+    <h3 data-en="📰 Current Affairs"
+        data-ta="📰 நடப்பு நிகழ்வுகள்">
+        📰 Current Affairs
+    </h3>
+
+    <p data-en="Read today's important news."
+       data-ta="இன்றைய முக்கிய செய்திகளைப் படியுங்கள்.">
+        Read today's important news.
+    </p>
+
+    <button onclick="showCurrentAffairs()"
+        data-en="Read News"
+        data-ta="செய்திகளைப் படி">
+        Read News
+    </button>
+</div>
+
+    <!-- PRELIMS & MAINS -->
+
+<div class="card">
+
+    <h3 data-en="📝 Prelims & Mains"
+        data-ta="📝 முதல்நிலை மற்றும் முதன்மைத் தேர்வு">
+        📝 Prelims & Mains
+    </h3>
+
+    <p data-en="Prepare for both examinations."
+       data-ta="இரண்டு தேர்வுகளுக்கும் தயாராகுங்கள்.">
+        Prepare for both examinations.
+    </p>
+
+    <button onclick="showSyllabus()"
+        data-en="View Complete Syllabus"
+        data-ta="முழு பாடத்திட்டத்தைப் பார்">
+        View Complete Syllabus
+    </button>
+
+</div>
+ <div class="card" onclick="showRevision()">
+    <h3 data-en="🔔 Daily Revision"
+        data-ta="🔔 தினசரி மறுபயிற்சி">
+        🔔 Daily Revision
+    </h3>
+
+    <p data-en="Revise your completed lessons."
+       data-ta="நீங்கள் படித்த பாடங்களை மீண்டும் படியுங்கள்.">
+       Revise your completed lessons.
+    </p>
+</div>
+</section>
+
+<div id="notesSection" class="card" style="display:none;">
+
+    <h2 data-en="📝 My Notes"
+        data-ta="📝 எனது குறிப்புகள்">
+        📝 My Notes
+    </h2>
+
+    <input type="text"
+        id="noteTitle"
+        placeholder="Enter Note Title"
+        data-en-placeholder="Enter Note Title"
+        data-ta-placeholder="குறிப்பின் தலைப்பை உள்ளிடவும்"
+        style="width:90%; padding:10px; margin:10px;">
+
+    <textarea id="noteContent"
+        placeholder="Write your notes here..."
+        data-en-placeholder="Write your notes here..."
+        data-ta-placeholder="உங்கள் குறிப்புகளை இங்கே எழுதுங்கள்..."
+        style="width:90%; height:150px; padding:10px; margin:10px;">
+    </textarea>
+
+    <br>
+
+    <button onclick="saveNote()"
+        data-en="Save Note"
+        data-ta="குறிப்பைச் சேமி">
+        Save Note
+    </button>
+
+    <div id="savedNotes"></div>
+
+    <br>
+
+    <button onclick="hideNotes()"
+        data-en="Back to Dashboard"
+        data-ta="முகப்புப் பக்கத்திற்குச் செல்ல">
+        Back to Dashboard
+    </button>
+    </div>
+
+<!-- THE HINDU CURRENT AFFAIRS -->
+
+<div id="currentAffairsSection" class="card" style="display:none;">
+
+    <h2 data-en="📰 Daily Current Affairs"
+        data-ta="📰 தினசரி நடப்பு நிகழ்வுகள்">
+        📰 Daily Current Affairs
+    </h2>
+
+    <p data-en="Based on The Hindu Newspaper"
+       data-ta="தி இந்து செய்தித்தாளை அடிப்படையாகக் கொண்டது">
+        Based on The Hindu Newspaper
+    </p>
+
+    <label for="newsDate"
+        data-en="Select Date:"
+        data-ta="தேதியைத் தேர்வு செய்:">
+        Select Date:
+    </label>
+
+    <br><br>
+
+    <input type="date" id="newsDate">
+
+    <br><br>
+
+    <button onclick="loadCurrentAffairs()"
+        data-en="Load News"
+        data-ta="செய்திகளைப் பெறு">
+        Load News
+    </button>
+
+    <p id="newsStatus"
+       data-en="Select a date to load news."
+       data-ta="செய்திகளைப் பெற தேதியைத் தேர்ந்தெடுக்கவும்.">
+       Select a date to load news.
+    </p>
+
+    <div id="newsContainer"></div>
+
+    <br>
+
+    <button onclick="hideCurrentAffairs()"
+        data-en="Back to Dashboard"
+        data-ta="முகப்புப் பக்கத்திற்குச் செல்ல">
+        Back to Dashboard
+    </button>
+
+</div>
+<!-- UPSC SYLLABUS SECTION -->
+<!-- UPSC பாடத்திட்டம் -->
+
+<div id="syllabusSection" class="card"
+     style="display:none; max-width:800px;">
+
+    <h2 data-en="📚 UPSC Complete Syllabus"
+        data-ta="📚 முழுமையான UPSC பாடத்திட்டம்">
+        📚 UPSC Complete Syllabus
+    </h2>
+
+    <p data-en="Choose your examination."
+       data-ta="உங்கள் தேர்வைத் தேர்ந்தெடுக்கவும்.">
+        Choose your examination.
+    </p>
+
+    <button onclick="showPrelims()"
+        data-en="Prelims Syllabus"
+        data-ta="முதல்நிலைத் தேர்வு பாடத்திட்டம்">
+        Prelims Syllabus
+    </button>
+
+    <button onclick="showMains()"
+        data-en="Mains Syllabus"
+        data-ta="முதன்மைத் தேர்வு பாடத்திட்டம்">
+        Mains Syllabus
+    </button>
+
+    <div id="prelimsSyllabus" style="display:none; text-align:left;">
+         <h2 data-en="Prelims / Preliminary Examination"
+    data-ta="முதல்நிலைத் தேர்வு">
+    Prelims / Preliminary Examination
+</h2>
+
+<p data-en="GS Paper I – General Studies (200 Marks)"
+   data-ta="தாள் I – பொது அறிவு (200 மதிப்பெண்கள்)">
+   GS Paper I – General Studies (200 Marks)
+</p>
+
+<p data-en="CSAT Paper II – 200 Marks (33% Qualifying)"
+   data-ta="CSAT தாள் II – 200 மதிப்பெண்கள் (33% தகுதி மதிப்பெண்)">
+   CSAT Paper II – 200 Marks (33% Qualifying)
+</p>
+    </div>
+
+    <div id="mainsSyllabus" style="display:none; text-align:left;">
+       <h2 data-en="Mains / Main Examination"
+    data-ta="முதன்மைத் தேர்வு">
+    Mains / Main Examination
+</h2>
+
+<p data-en="Essay Writing"
+   data-ta="கட்டுரை எழுதுதல்">Essay Writing</p>
+
+<p data-en="GS Paper I – History, Society and Geography"
+   data-ta="GS தாள் I – வரலாறு, சமூகம் மற்றும் புவியியல்">
+   GS Paper I – History, Society and Geography
+</p>
+
+<p data-en="GS Paper II – Polity and Governance"
+   data-ta="GS தாள் II – அரசியல் மற்றும் நிர்வாகம்">
+   GS Paper II – Polity and Governance
+</p>
+
+<p data-en="GS Paper III – Economy, Science and Environment"
+   data-ta="GS தாள் III – பொருளாதாரம், அறிவியல் மற்றும் சுற்றுச்சூழல்">
+   GS Paper III – Economy, Science and Environment
+</p>
+
+<p data-en="GS Paper IV – Ethics"
+   data-ta="GS தாள் IV – நெறிமுறைகள்">
+   GS Paper IV – Ethics
+</p>
+
+<p data-en="Optional Subject – Paper I & II"
+   data-ta="விருப்பப் பாடம் – தாள் I மற்றும் II">
+   Optional Subject – Paper I & II
+</p>
+    </div>
+
+    <br>
+
+    <button onclick="hideSyllabus()"
+        data-en="Back to Dashboard"
+        data-ta="முகப்புக்குச் செல்">
+        Back to Dashboard
+    </button>
+
+</div>
+
+ 
+<section class="container">
+    <h2 data-en="📚 My Study Planner" data-ta="📚 எனது படிப்புத் திட்டம்">📚 My Study Planner</h2>
+
+    <div class="card">
+        <h3 data-en="Daily Study Hours" data-ta="தினசரி படிப்பு நேரம்">Daily Study Hours</h3>
+        <input type="number" id="hours" data-en-placeholder="Enter study hours" data-ta-placeholder="படிப்பு நேரத்தை உள்ளிடவும்" placeholder="Enter study hours">
+        <h3 data-en="Select Subjects" data-ta="பாடங்களைத் தேர்ந்தெடுக்கவும்">Select Subjects</h3>
+
+<label>
+    <input type="checkbox" value="History">
+    <span data-en="History" data-ta="வரலாறு">History</span>
+</label><br>
+
+<label>
+    <input type="checkbox" value="Geography">
+    <span data-en="Geography" data-ta="புவியியல்">Geography</span>
+</label><br>
+
+<label>
+    <input type="checkbox" value="Polity">
+    <span data-en="Polity" data-ta="அரசியல் அமைப்பு">Polity</span>
+</label><br>
+
+<label>
+    <input type="checkbox" value="Economy">
+    <span data-en="Economy" data-ta="பொருளாதாரம்">Economy</span>
+</label><br>
+
+<label>
+    <input type="checkbox" value="Current Affairs">
+    <span data-en="Current Affairs" data-ta="நடப்பு நிகழ்வுகள்">Current Affairs</span>
+</label><br>
+        <button onclick="createPlan()" data-en="Create Plan" data-ta="திட்டத்தை உருவாக்கு">Create Plan</button>
+        <p id="result"></p>
+        <div class="card">
+    <h3 data-en="📊 Daily Study Progress"
+        data-ta="📊 தினசரி படிப்பு முன்னேற்றம்">
+        📊 Daily Study Progress
+    </h3>
+
+    <p id="progress"
+       data-en="0% Completed"
+       data-ta="0% முடிக்கப்பட்டது">
+       0% Completed
+    </p>
+
+    <div class="progress-container">
+        <div id="progressBar"></div>
+    </div>
+
+    <p id="completedCount"
+   data-en="Completed Subjects: 0"
+   data-ta="முடிக்கப்பட்ட பாடங்கள்: 0">
+   Completed Subjects: 0
+</p>
+    <p id="pendingCount"
+   data-en="Pending Subjects: 5"
+   data-ta="மீதமுள்ள பாடங்கள்: 5">
+   Pending Subjects: 5
+</p>
+
+<p id="totalCount"
+   data-en="Total Subjects: 5"
+   data-ta="மொத்தப் பாடங்கள்: 5">
+   Total Subjects: 5
+</p>
+
+    <div id="completedSubjects">
+
+        <label>
+            <input type="checkbox" class="completed">
+            <span data-en="History" data-ta="வரலாறு">History</span>
+        </label><br>
+
+        <label>
+            <input type="checkbox" class="completed">
+            <span data-en="Geography" data-ta="புவியியல்">Geography</span>
+        </label><br>
+
+        <label>
+            <input type="checkbox" class="completed">
+            <span data-en="Polity" data-ta="அரசியல் அமைப்பு">Polity</span>
+        </label><br>
+
+        <label>
+            <input type="checkbox" class="completed">
+            <span data-en="Economy" data-ta="பொருளாதாரம்">Economy</span>
+        </label><br>
+
+        <label>
+            <input type="checkbox" class="completed">
+            <span data-en="Current Affairs" data-ta="நடப்பு நிகழ்வுகள்">Current Affairs</span>
+        </label><br>
+    </div>
+</div>
+ 
+ 
+</section>
+<script>
+    // Language Change Function
+// மொழியை மாற்றும் செயல்பாடு
+
+function changeLanguage(lang) {
+
+    document.documentElement.lang = lang;
+    window.currentLanguage = lang;
+
+    // Change existing text
+    document.querySelectorAll("[data-en]").forEach(function(element) {
+        const translatedText = element.getAttribute("data-" + lang);
+
+        if (translatedText !== null) {
+            element.textContent = translatedText;
+        }
+    });
+
+    // Change placeholders
+    document.querySelectorAll("[data-en-placeholder]").forEach(function(element) {
+        const placeholderText =
+            element.getAttribute("data-" + lang + "-placeholder");
+
+        if (placeholderText !== null) {
+            element.placeholder = placeholderText;
+        }
+    });
+
+    // Refresh Current Affairs in selected language
+    // தேர்ந்தெடுத்த மொழியில் செய்திகளை மீண்டும் ஏற்றுதல்
+
+    const newsContainer = document.getElementById("newsContainer");
+
+    if (newsContainer && newsContainer.children.length > 0) {
+        loadCurrentAffairs();
+    }
+}
+    
+     function createPlan() {
+    let hours = Number(document.getElementById("hours").value);
+    let lang = document.documentElement.lang;
+
+    if (hours <= 0 || !Number.isFinite(hours)) {
+        alert("Please enter valid study hours!");
+        return;
+    }
+
+    let allSubjects = [
+        { en: "History", ta: "வரலாறு" },
+        { en: "Geography", ta: "புவியியல்" },
+        { en: "Polity", ta: "அரசியல் அமைப்பு" },
+        { en: "Economy", ta: "பொருளாதாரம்" },
+        { en: "Current Affairs", ta: "நடப்பு நிகழ்வுகள்" }
+    ];
+
+    let subjects = allSubjects.filter(function(subject) {
+        let checkbox = document.querySelector(
+            'input[value="' + subject.en + '"]'
+        );
+        return checkbox && checkbox.checked;
+    });
+
+    if (subjects.length === 0) {
+        alert("Please select at least one subject!");
+        return;
+    }
+
+    let time = hours / subjects.length;
+
+    let output = `
+        <h3>${lang === "ta" ? "தினசரி படிப்பு அட்டவணை" : "Daily Study Timetable"}</h3>
+        <table style="width:100%; border-collapse:collapse;">
+            <tr>
+                <th style="border:1px solid #ccc; padding:10px;">
+                    ${lang === "ta" ? "பாடம்" : "Subject"}
+                </th>
+                <th style="border:1px solid #ccc; padding:10px;">
+                    ${lang === "ta" ? "படிப்பு நேரம்" : "Study Hours"}
+                </th>
+            </tr>
+    `;
+
+    subjects.forEach(function(subject) {
+        let name = lang === "ta" ? subject.ta : subject.en;
+
+        output += `
+            <tr>
+                <td style="border:1px solid #ccc; padding:10px;">${name}</td>
+                <td style="border:1px solid #ccc; padding:10px;">
+                    ${time.toFixed(1)} ${lang === "ta" ? "மணி நேரம்" : "hours"}
+                </td>
+            </tr>
+        `;
+    });
+
+    output += `</table>`;
+    document.getElementById("result").innerHTML = output;
+}
+ function updateProgress() {
+    let checkboxes = document.querySelectorAll(".completed");
+    let total = checkboxes.length;
+    let completed = document.querySelectorAll(".completed:checked").length;
+
+    let percentage = total === 0 ? 0 : (completed / total) * 100;
+
+    let lang = document.documentElement.lang;
+
+    document.getElementById("progress").innerText =
+        lang === "ta"
+        ? Math.round(percentage) + "% முடிக்கப்பட்டது"
+        : Math.round(percentage) + "% Completed";
+
+    document.getElementById("progressBar").style.width =
+        percentage + "%";
+
+    document.getElementById("completedCount").innerText =
+        lang === "ta"
+        ? "முடிக்கப்பட்ட பாடங்கள்: " + completed
+        : "Completed Subjects: " + completed;
+
+    document.getElementById("pendingCount").innerText =
+        lang === "ta"
+        ? "மீதமுள்ள பாடங்கள்: " + (total - completed)
+        : "Pending Subjects: " + (total - completed);
+
+    document.getElementById("totalCount").innerText =
+        lang === "ta"
+        ? "மொத்தப் பாடங்கள்: " + total
+        : "Total Subjects: " + total;
+}
+
+document.querySelectorAll(".completed").forEach(function(box) {
+    box.addEventListener("change", updateProgress);
+});
+
+updateProgress();
+function showRevision() {
+    document.getElementById("revisionSection").style.display = "block";
+}
+
+function hideRevision() {
+    document.getElementById("revisionSection").style.display = "none";
+}
+// NOTES FUNCTIONS / குறிப்புகள் செயல்பாடுகள்
+
+function showNotes() {
+    document.getElementById("notesSection").style.display = "block";
+    displayNotes();
+}
+
+function hideNotes() {
+    document.getElementById("notesSection").style.display = "none";
+}
+
+function saveNote() {
+    let title = document.getElementById("noteTitle").value.trim();
+    let content = document.getElementById("noteContent").value.trim();
+
+    let lang = document.documentElement.lang;
+
+    if (title === "" || content === "") {
+        alert(lang === "ta"
+            ? "தலைப்பு மற்றும் குறிப்புகளை உள்ளிடவும்!"
+            : "Please enter title and notes!");
+        return;
+    }
+
+    let notes = JSON.parse(localStorage.getItem("upscNotes")) || [];
+
+    notes.push({
+        title: title,
+        content: content
+    });
+
+    localStorage.setItem("upscNotes", JSON.stringify(notes));
+
+    document.getElementById("noteTitle").value = "";
+    document.getElementById("noteContent").value = "";
+
+    displayNotes();
+
+    alert(lang === "ta"
+        ? "குறிப்பு சேமிக்கப்பட்டது!"
+        : "Note Saved Successfully!");
+}
+
+function displayNotes() {
+    let notes = JSON.parse(localStorage.getItem("upscNotes")) || [];
+    let container = document.getElementById("savedNotes");
+    let lang = document.documentElement.lang;
+
+    if (notes.length === 0) {
+        container.innerHTML = lang === "ta"
+            ? "<p>இன்னும் குறிப்புகள் இல்லை.</p>"
+            : "<p>No notes saved yet.</p>";
+        return;
+    }
+
+    container.innerHTML = notes.map((note, index) => `
+        <div class="card">
+            <h3>${escapeNoteText(note.title)}</h3>
+            <p style="white-space:pre-wrap;">${escapeNoteText(note.content)}</p>
+
+            <button onclick="deleteNote(${index})">
+                ${lang === "ta" ? "நீக்கு" : "Delete"}
+            </button>
+        </div>
+    `).join("");
+}
+
+function deleteNote(index) {
+    let notes = JSON.parse(localStorage.getItem("upscNotes")) || [];
+
+    notes.splice(index, 1);
+
+    localStorage.setItem("upscNotes", JSON.stringify(notes));
+
+    displayNotes();
+}
+
+function escapeNoteText(text) {
+    return String(text).replace(/[&<>"']/g, function(char) {
+        return {
+            "&": "&amp;",
+            "<": "&lt;",
+            ">": "&gt;",
+            '"': "&quot;",
+            "'": "&#39;"
+        }[char];
+    });
+}
+
+// THE HINDU CURRENT AFFAIRS
+// தி இந்து நடப்பு நிகழ்வுகள்
+
+const hinduFeeds = [
+    {
+        name: "National",
+        ta: "தேசிய செய்திகள்",
+        url: "https://www.thehindu.com/news/national/feeder/default.rss"
+    },
+    {
+        name: "International",
+        ta: "சர்வதேச செய்திகள்",
+        url: "https://www.thehindu.com/news/international/feeder/default.rss"
+    },
+    {
+        name: "Tamil Nadu",
+        ta: "தமிழ்நாடு செய்திகள்",
+        url: "https://www.thehindu.com/news/national/tamil-nadu/feeder/default.rss"
+    },
+    {
+        name: "Economy",
+        ta: "பொருளாதாரம்",
+        url: "https://www.thehindu.com/business/Economy/feeder/default.rss"
+    },
+    {
+        name: "Editorial",
+        ta: "தலையங்கம்",
+        url: "https://www.thehindu.com/opinion/editorial/feeder/default.rss"
+    },
+    {
+        name: "Science & Technology",
+        ta: "அறிவியல் மற்றும் தொழில்நுட்பம்",
+        url: "https://www.thehindu.com/sci-tech/science/feeder/default.rss"
+    },
+    {
+        name: "Environment",
+        ta: "சுற்றுச்சூழல்",
+        url: "https://www.thehindu.com/sci-tech/energy-and-environment/feeder/default.rss"
+    }
+];
+
+window.showCurrentAffairs = function() {
+    const section = document.getElementById("currentAffairsSection");
+
+    if (!section) {
+        alert("Current Affairs Section Not Found!");
+        return;
+    }
+
+    section.style.display = "block";
+
+    section.scrollIntoView({
+        behavior: "smooth",
+        block: "start"
+    });
+
+    loadCurrentAffairs();
+};
+ window.hideCurrentAffairs = function() {
+    const section = document.getElementById("currentAffairsSection");
+
+    if (section) {
+        section.style.display = "none";
+    }
+};
+// UPSC News Filter Keywords
+// UPSC முக்கியச் செய்திகளுக்கான சொற்கள்
+
+ const upscKeywords = [
+
+    // Polity & Governance
+    "constitution", "supreme court", "high court",
+    "parliament", "president of india", "governor",
+    "election commission", "fundamental rights",
+    "federalism", "judiciary", "legislation",
+    "governance", "public administration",
+    "electoral reforms", "ordinance",
+
+    // Economy
+    "economy", "inflation", "gdp", "budget",
+    "rbi", "monetary policy", "fiscal policy",
+    "unemployment", "trade", "foreign investment",
+    "exports", "imports", "taxation",
+    "economic growth", "financial inclusion",
+
+    // Environment
+    "environment", "climate change",
+    "biodiversity", "wildlife", "forest",
+    "conservation", "renewable energy",
+    "global warming", "pollution",
+    "sustainable development", "ecosystem",
+
+    // Science & Technology
+    "science", "technology", "artificial intelligence",
+    "isro", "space research", "satellite",
+    "biotechnology", "cyber security",
+    "digital india", "semiconductor",
+
+    // International Relations
+    "international relations", "united nations",
+    "india-eu", "india-us", "bilateral relations",
+    "foreign policy", "diplomacy", "fta",
+    "international trade", "geopolitics",
+
+    // Social Issues
+    "education", "health", "poverty",
+    "gender equality", "social justice",
+    "public health", "nutrition",
+    "population", "welfare scheme",
+
+    // Agriculture & Geography
+    "agriculture", "farmers", "irrigation",
+    "food security", "monsoon", "drought",
+    "flood", "earthquake", "disaster management",
+
+    // Tamil Nadu
+    "state policy", "public policy",
+"government scheme", "water management",
+"inter-state river dispute",
+"regional development",
+
+
+// Tamil Keywords
+    "இந்திய அரசியலமைப்பு", "உச்சநீதிமன்றம்",
+    "நாடாளுமன்றம்", "தேர்தல் ஆணையம்",
+    "பொருளாதாரம்", "பணவீக்கம்",
+    "சுற்றுச்சூழல்", "காலநிலை மாற்றம்",
+    "பல்லுயிர்", "வனவிலங்கு",
+    "அறிவியல்", "தொழில்நுட்பம்",
+    "வேளாண்மை", "விவசாயிகள்",
+    "உணவுப் பாதுகாப்பு", "பேரிடர் மேலாண்மை",
+    "சமூக நீதி", "கல்வி", "பொது சுகாதாரம்"
+];
+
+function isUPSCRelevant(news) {
+    const text = (
+        (news.title || "") + " " +
+        (news.description || "")
+    ).toLowerCase();
+
+    return upscKeywords.some(keyword =>
+        text.includes(keyword.toLowerCase())
+    );
+};
+// Clean RSS News Description
+// RSS செய்திகளின் HTML குறியீடுகளை நீக்குதல்
+
+function cleanNewsText(html) {
+    const parser = new DOMParser();
+    const doc = parser.parseFromString(
+        html || "",
+        "text/html"
+    );
+
+    return (doc.body.textContent || "").trim();
+}
+
+ 
+function getUPSCScore(news) {
+
+    const title = (
+        (news.title || "") + " " +
+        (news.titleTa || "")
+    ).toLowerCase();
+
+    const description = (
+        (news.description || "") + " " +
+        (news.descriptionTa || "")
+    ).toLowerCase();
+
+    const highKeywords = [
+        "supreme court", "constitution",
+        "parliament", "fundamental rights",
+        "climate change", "biodiversity",
+        "monetary policy", "fiscal policy",
+        "rbi", "gdp", "foreign policy",
+        "united nations", "international treaty",
+        "isro", "artificial intelligence",
+        "government scheme", "economic survey",
+        "உச்ச நீதிமன்றம்", "அரசியலமைப்பு",
+        "நாடாளுமன்றம்", "அடிப்படை உரிமைகள்",
+        "காலநிலை மாற்றம்", "பல்லுயிர்",
+        "பணவியல் கொள்கை", "நிதிக் கொள்கை",
+        "இந்திய ரிசர்வ் வங்கி", "பொருளாதாரம்",
+        "வெளியுறவுக் கொள்கை", "ஐக்கிய நாடுகள்",
+        "சர்வதேச ஒப்பந்தம்", "இஸ்ரோ",
+        "செயற்கை நுண்ணறிவு", "அரசுத் திட்டம்"
+    ];
+
+    const mediumKeywords = [
+        "high court", "election commission",
+        "governance", "public policy",
+        "agriculture", "food security",
+        "education", "public health",
+        "renewable energy", "pollution",
+        "international relations", "trade",
+        "unemployment", "disaster management",
+        "social justice", "federalism",
+        "உயர் நீதிமன்றம்", "தேர்தல் ஆணையம்",
+        "நிர்வாகம்", "பொதுக் கொள்கை",
+        "விவசாயம்", "உணவுப் பாதுகாப்பு",
+        "கல்வி", "பொது சுகாதாரம்",
+        "புதுப்பிக்கத்தக்க ஆற்றல்", "மாசுபாடு",
+        "சர்வதேச உறவுகள்", "வர்த்தகம்",
+        "வேலையின்மை", "பேரிடர் மேலாண்மை",
+        "சமூக நீதி", "கூட்டாட்சி"
+    ];
+
+    let score = 0;
+
+    highKeywords.forEach(keyword => {
+        if (title.includes(keyword)) score += 3;
+        else if (description.includes(keyword)) score += 2;
+    });
+
+    mediumKeywords.forEach(keyword => {
+        if (title.includes(keyword)) score += 2;
+        else if (description.includes(keyword)) score += 1;
+    });
+
+    if (score >= 4) {
+        return {
+            level: "High",
+            levelTa: "அதிக முக்கியத்துவம்",
+            score: score
+        };
+    }
+
+    if (score >= 2) {
+        return {
+            level: "Medium",
+            levelTa: "மிதமான முக்கியத்துவம்",
+            score: score
+        };
+    }
+
+    return {
+        level: "Low",
+        levelTa: "குறைந்த முக்கியத்துவம்",
+        score: score
+    };
+}
+
+  async function loadCurrentAffairs() {
+    const container = document.getElementById("newsContainer");
+    const status = document.getElementById("newsStatus");
+    const selectedDate = document.getElementById("newsDate").value;
+    const lang = document.documentElement.lang;
+
+    if (!selectedDate) return;
+
+    container.innerHTML = "";
+
+    status.textContent =
+        lang === "ta" ? "செய்திகள் ஏற்றப்படுகின்றன..." : "Loading news...";
+
+    let allNews = [];
+
+    const results = await Promise.allSettled(
+        hinduFeeds.map(async feed => {
+            const api =
+                "https://api.rss2json.com/v1/api.json?rss_url=" +
+                encodeURIComponent(feed.url);
+
+            const response = await fetch(api);
+
+            if (!response.ok) {
+                throw new Error("Feed unavailable");
+            }
+
+            const data = await response.json();
+
+            if (data.status !== "ok") {
+                throw new Error("RSS conversion failed");
+            }
+
+            return (data.items || []).map(item => ({
+                category: feed.name,
+                categoryTa: feed.ta,
+                title: item.title,
+                description: cleanNewsText(item.description),
+                link: item.link,
+                date: item.pubDate,
+                id: item.guid || item.link
+            }));
+        })
+    );
+
+    results.forEach(result => {
+        if (result.status === "fulfilled") {
+            allNews.push(...result.value);
+        }
+    });
+    // RSS Debug Test
+// RSS செய்தி சோதனை
+
+console.log("Selected Date:", selectedDate);
+console.log("Total RSS Articles:", allNews.length);
+
+console.log(
+    "Successful Feeds:",
+    results.filter(r => r.status === "fulfilled").length
+);
+console.log(
+    "Failed Feed Details:",
+    results
+        .filter(r => r.status === "rejected")
+        .map(r => r.reason?.message || r.reason)
+);
+
+console.log(
+    "Available News Dates:",
+    allNews.slice(0, 10).map(item => item.date)
+);
+console.log("Total RSS News:", allNews.length);
+console.log("Selected Date:", selectedDate);
+  const dailyNews = allNews.filter(item => {
+    const date = new Date(item.date);
+
+    if (isNaN(date.getTime())) return false;
+
+    const newsDate =
+    date.getFullYear() + "-" +
+    String(date.getMonth() + 1).padStart(2, "0") + "-" +
+    String(date.getDate()).padStart(2, "0");
+
+    return newsDate === selectedDate;
+});
+
+ 
+// Remove duplicate news
+// நகல் செய்திகளை நீக்குதல்
+
+const uniqueNews = [
+    ...new Map(dailyNews.map(item => [item.link, item])).values()
+];
+
+// Filter UPSC relevant news
+// UPSC தேர்வுக்குத் தொடர்புடைய செய்திகளை மட்டும் தேர்வு செய்தல்
+ const filteredNews = [...uniqueNews];
+// Sort latest news first
+// சமீபத்திய செய்திகளை முதலில் காட்டுதல்
+
+filteredNews.sort(
+    (a, b) => new Date(b.date) - new Date(a.date)
+);
+
+filteredNews.sort(
+    (a, b) => new Date(b.date) - new Date(a.date)
+);
+
+    uniqueNews.sort((a, b) => new Date(b.date) - new Date(a.date));
+
+    if (filteredNews.length === 0) {
+        status.textContent =
+            lang === "ta"
+            ? "இந்த தேதிக்கான செய்திகள் கிடைக்கவில்லை. வேறு தேதியைத் தேர்வு செய்."
+            : "No articles found for this date. Try another date.";
+
+        return;
+    }
+    
+ 
+// Automatic Tamil News Translation
+// தானியங்கி தமிழ் செய்தி மொழிபெயர்ப்பு
+
+if (lang === "ta") {
+
+    for (const item of filteredNews) {
+
+        const cacheKey = "upscTamilNews_" + item.id;
+
+        const saved = localStorage.getItem(cacheKey);
+
+        if (saved) {
+            try {
+                const translated = JSON.parse(saved);
+
+                item.titleTa = translated.title;
+                item.descriptionTa = translated.description;
+
+                continue;
+
+            } catch (error) {
+                console.error("Translation Cache Error:", error);
+            }
+        }
+
+        try {
+
+            const response = await fetch(
+                "http://localhost:3000/api/translate-news-local",
+                {
+                    method: "POST",
+                    headers: {
+                        "Content-Type": "application/json"
+                    },
+                    body: JSON.stringify({
+                        title: item.title,
+                        description: item.description || item.title,
+                        language: "ta"
+                    })
+                }
+            );
+
+            if (!response.ok) {
+                throw new Error("Translation API failed");
+            }
+
+            const translated = await response.json();
+
+            if (translated.success) {
+
+                item.titleTa = translated.title;
+                item.descriptionTa = translated.description;
+
+                localStorage.setItem(
+                    cacheKey,
+                    JSON.stringify(translated)
+                );
+            }
+
+        } catch (error) {
+            console.error(
+                "Tamil News Translation Error:",
+                error.message
+            );
+        }
+    }
+}
+
+   status.textContent =
+    lang === "ta"
+    ? "மொத்தம் " + filteredNews.length + " முக்கியச் செய்திகள்"
+    : filteredNews.length + " UPSC-related articles found";
+console.log("Total filtered news:", filteredNews.length);
+console.log("News container:", container);
+    filteredNews.forEach(item => {
+        const card = document.createElement("div");
+        card.className = "news-card";
+
+        const readKey = "upscRead_" + item.id;
+        const isRead = localStorage.getItem(readKey) === "true";
+
+        const heading = document.createElement("h3");
+        heading.textContent =
+            lang === "ta" ? item.categoryTa : item.category;
+
+        const title = document.createElement("h4");
+        title.textContent =
+    lang === "ta" ? (item.titleTa || item.title) : item.title;
+        // UPSC Importance
+// UPSC முக்கியத்துவம்
+
+const importance = getUPSCScore(item);
+
+const scoreBadge = document.createElement("p");
+
+scoreBadge.textContent =
+    lang === "ta"
+        ? "🎯 UPSC முக்கியத்துவம்: " + importance.levelTa +
+          " (" + importance.score + ")"
+        : "🎯 UPSC Importance: " + importance.level +
+          " (" + importance.score + ")";
+
+scoreBadge.style.fontWeight = "bold";
+
+        const description = document.createElement("p");
+        description.textContent =
+    lang === "ta"
+        ? (item.descriptionTa || item.description)
+        : item.description;
+
+        const date = document.createElement("small");
+        date.textContent = new Date(item.date).toLocaleString();
+
+        const link = document.createElement("a");
+        link.href = item.link;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        link.textContent =
+            lang === "ta" ? "The Hindu செய்தியைப் படி" : "Read on The Hindu";
+
+        const label = document.createElement("label");
+        const checkbox = document.createElement("input");
+        checkbox.type = "checkbox";
+        checkbox.checked = isRead;
+
+        checkbox.addEventListener("change", () => {
+            localStorage.setItem(readKey, checkbox.checked);
+        });
+
+        label.appendChild(checkbox);
+        label.append(
+            document.createTextNode(
+                lang === "ta" ? " படித்துவிட்டேன்" : " Mark as Read"
+            )
+        );
+ 
+// Gemini AI Study Notes
+// ஜெமினி AI படிப்புக் குறிப்புகள்
+
+const studyDetails = document.createElement("div");
+studyDetails.className = "study-details";
+
+const aiButton = document.createElement("button");
+
+aiButton.textContent =
+    lang === "ta"
+        ? "🤖 AI படிப்புக் குறிப்புகளை உருவாக்கு"
+        : "🤖 Generate AI Study Notes";
+
+const aiResult = document.createElement("p");
+
+aiResult.style.whiteSpace = "pre-line";
+
+aiButton.addEventListener("click", async () => {
+    aiButton.disabled = true;
+
+    aiResult.textContent =
+        lang === "ta"
+            ? "AI குறிப்புகள் தயாராகின்றன... காத்திருக்கவும்."
+            : "Generating AI notes... Please wait.";
+
+    try {
+        const response = await fetch(
+            "http://localhost:3000/api/current-affairs",
+            {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json"
+                },
+                body: JSON.stringify({
+                    title: item.title,
+                    description: item.description
+                })
+            }
+        );
+
+        const data = await response.json();
+
+        if (!response.ok || !data.success) {
+            throw new Error(data.error || "AI request failed");
+        }
+
+        aiResult.textContent = data.result;
+
+        aiButton.textContent =
+            lang === "ta"
+                ? "✓ AI குறிப்புகள் தயாராகிவிட்டன"
+                : "✓ AI Notes Generated";
+
+    } catch (error) {
+        console.error("AI Notes Error:", error);
+
+        aiResult.textContent =
+            lang === "ta"
+                ? "AI குறிப்புகளைப் பெற முடியவில்லை. மீண்டும் முயற்சிக்கவும்."
+                : "Unable to get AI notes. Please try again.";
+
+        aiButton.disabled = false;
+    }
+});
+
+studyDetails.append(aiButton, aiResult);
+
+        // Display all UPSC study details
+// அனைத்து UPSC படிப்பு குறிப்புகளையும் காட்டுதல்
+
+card.append(
+    heading,
+    title,
+    scoreBadge,
+    description,
+    studyDetails,
+    date,
+    document.createElement("br"),
+    link,
+    document.createElement("br"),
+    label
+);
+
+        container.appendChild(card);
+    });
+}
+
+function updateNewsProgress() {
+    let checkboxes = document.querySelectorAll(".newsRead");
+    let total = checkboxes.length;
+    let completed = document.querySelectorAll(".newsRead:checked").length;
+
+    let lang = document.documentElement.lang;
+
+    document.getElementById("newsProgress").innerText =
+        lang === "ta"
+        ? total + " இல் " + completed + " படிக்கப்பட்டது"
+        : completed + " / " + total + " Read";
+
+    localStorage.setItem(
+        "upscNewsProgress",
+        JSON.stringify(
+            Array.from(checkboxes).map(box => box.checked)
+        )
+    );
+}
+
+function loadNewsProgress() {
+    let saved = JSON.parse(
+        localStorage.getItem("upscNewsProgress") || "[]"
+    );
+
+    let checkboxes = document.querySelectorAll(".newsRead");
+
+    checkboxes.forEach((box, index) => {
+        box.checked = saved[index] || false;
+    });
+
+    updateNewsProgress();
+}
+
+document.querySelectorAll(".newsRead").forEach(box => {
+    box.addEventListener("change", updateNewsProgress);
+});
+ 
+// UPSC SYLLABUS FUNCTIONS
+// UPSC பாடத்திட்ட செயல்பாடுகள்
+
+function showSyllabus() {
+    document.getElementById("syllabusSection").style.display = "block";
+
+    document.getElementById("prelimsSyllabus").style.display = "none";
+    document.getElementById("mainsSyllabus").style.display = "none";
+
+    document.getElementById("syllabusSection").scrollIntoView({
+        behavior: "smooth"
+    });
+}
+
+function showPrelims() {
+    document.getElementById("prelimsSyllabus").style.display = "block";
+    document.getElementById("mainsSyllabus").style.display = "none";
+}
+
+function showMains() {
+    document.getElementById("mainsSyllabus").style.display = "block";
+    document.getElementById("prelimsSyllabus").style.display = "none";
+}
+
+function hideSyllabus() {
+    document.getElementById("syllabusSection").style.display = "none";
+}
+</script>
+<div id="revisionSection" style="display:none; padding:20px;">
+
+    <h2 data-en="🔔 Daily Revision"
+        data-ta="🔔 தினசரி மறுபயிற்சி">
+        🔔 Daily Revision
+    </h2>
+
+    <h3 data-en="Today's Revision Tasks"
+        data-ta="இன்றைய மறுபயிற்சி பாடங்கள்">
+        Today's Revision Tasks
+    </h3>
+
+    <label>
+        <input type="checkbox">
+        <span data-en="Revise History" data-ta="வரலாறு படிக்கவும்">Revise History</span>
+    </label><br>
+
+    <label>
+        <input type="checkbox">
+        <span data-en="Revise Geography" data-ta="புவியியல் படிக்கவும்">Revise Geography</span>
+    </label><br>
+
+    <label>
+        <input type="checkbox">
+        <span data-en="Revise Polity" data-ta="அரசியல் அமைப்பு படிக்கவும்">Revise Polity</span>
+    </label><br>
+
+    <label>
+        <input type="checkbox">
+        <span data-en="Revise Economy" data-ta="பொருளாதாரம் படிக்கவும்">Revise Economy</span>
+    </label><br>
+
+    <label>
+        <input type="checkbox">
+        <span data-en="Revise Current Affairs" data-ta="நடப்பு நிகழ்வுகள் படிக்கவும்">Revise Current Affairs</span>
+    </label><br><br>
+
+    <button onclick="hideRevision()"
+        data-en="Back to Dashboard"
+        data-ta="முகப்புப் பக்கத்திற்குச் செல்ல">
+        Back to Dashboard
+    </button>
+
+</div>
+ 
+<script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/12.6.0/firebase-app.js";
+
+    import {
+        getFirestore,
+        collection,
+        getDocs
+    } from "https://www.gstatic.com/firebasejs/12.6.0/firebase-firestore.js";
+
+    const firebaseConfig = {
+        apiKey: "AIzaSyA7Fvlyj24dIg40OB4LwrE7xkfwPabNINs",
+        authDomain: "upsc-mate-b65b0.firebaseapp.com",
+        projectId: "upsc-mate-b65b0",
+        storageBucket: "upsc-mate-b65b0.firebasestorage.app",
+        messagingSenderId: "256248696169",
+        appId: "1:256248696169:web:93782d46c28abf3d6881f8",
+        measurementId: "G-SQ1ERKQ7DQ"
+    };
+
+    const app = initializeApp(firebaseConfig);
+    const db = getFirestore(app);
+
+    let quizQuestions = [];
+
+    async function loadQuestions() {
+        try {
+            const snapshot = await getDocs(
+                collection(db, "quiz_questions")
+            );
+
+            quizQuestions = snapshot.docs.map(doc => doc.data());
+            console.log("FIRST QUESTION DATA:", quizQuestions[0]);
+
+            console.log("Questions Loaded / கேள்விகள் வந்துவிட்டன:", quizQuestions.length);
+
+        } catch (error) {
+            console.error("Quiz Error / பிழை:", error);
+        }
+    }
+
+    await loadQuestions();
+
+     window.startQuiz = function() {
+    if (!quizQuestions.length) {
+        alert("Questions not available / கேள்விகள் கிடைக்கவில்லை");
+        return;
+    }
+
+    document.getElementById("quizArea").style.display = "block";
+
+    window.currentQuestionIndex = 0;
+    showQuestion();
+};
+
+function showQuestion() {
+    const question = quizQuestions[window.currentQuestionIndex];
+    window.currentQuestion = question;
+
+    const lang = window.currentLanguage || "en";
+
+
+    const questionContainer = document.getElementById("questionContainer");
+
+    questionContainer.innerHTML = `
+        <h3>
+            ${lang === "ta" ? question.question_ta : question.question_en}
+        </h3>
+
+        ${(question.options_en || []).map((option, index) => `
+            <p>
+                <button onclick="checkAnswer(${index})">
+                    ${lang === "ta"
+                        ? (question.options_ta || [])[index]
+                        : option}
+                </button>
+            </p>
+        `).join("")}
+    `;
+}
+
+window.checkAnswer = function(selectedIndex) {
+    const question = window.currentQuestion;
+    const lang = window.currentLanguage || "en";
+    const questionContainer = document.getElementById("questionContainer");
+
+    if (selectedIndex === question.answerIndex) {
+        questionContainer.innerHTML += `
+            <h3 style="color:green;">
+                ${lang === "ta" ? "சரியான பதில்! 🎉" : "Correct Answer! 🎉"}
+            </h3>
+
+            <p>
+                ${lang === "ta"
+                    ? question.explanation_ta || ""
+                    : question.explanation_en || ""}
+            </p>
+
+            <button onclick="nextQuestion()">
+                ${lang === "ta" ? "அடுத்த கேள்வி" : "Next Question"}
+            </button>
+        `;
+    } else {
+        questionContainer.innerHTML += `
+            <h3 style="color:red;">
+                ${lang === "ta"
+                    ? "தவறான பதில்! மீண்டும் முயற்சி செய்."
+                    : "Wrong Answer! Try again."}
+            </h3>
+        `;
+    }
+};
+
+window.nextQuestion = function() {
+    window.currentQuestionIndex++;
+
+    if (window.currentQuestionIndex >= quizQuestions.length) {
+        alert(
+            window.currentLanguage === "ta"
+                ? "அனைத்து கேள்விகளும் முடிந்துவிட்டன!"
+                : "All questions completed!"
+        );
+        return;
+    }
+
+    showQuestion();
+};
+</script>
+</body>
+</html>

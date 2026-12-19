@@ -1,0 +1,13 @@
+.env
+node_modules/
+*firebase-adminsdk*.json
+.env
+backend/.env
+node_modules/
+*firebase-adminsdk*.json
+__pycache__/
+*.pyc
+.venv/
+venv/
+.cache/
+translation_env/
